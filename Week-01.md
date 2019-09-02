@@ -2,7 +2,8 @@
 * Introductions
 * Intro to Course - Syllabus review
 * What is the Web?
-* GitHub, Markdown + the Class Wiki
+* Web Dev Workflow Overview
+* Intro to HTML (if time)
 
 ###### Assignment For Thursday:
 * Sign up for Github + [email me](rebleo@nyu.edu) your username from the address you intend to check in this class.
