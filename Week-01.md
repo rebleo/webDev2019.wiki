@@ -11,8 +11,9 @@
 
 ***
 ###### HTML Resources
-* [Code Academy](https://www.codecademy.com/learn/learn-html)
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/HTML)
+* [Code Academy](https://www.codecademy.com/learn/learn-html)
+* [W3 Schools](https://www.w3schools.com/html/)
 * [Codeburst](https://codeburst.io/25-html-css-tutorials-6a864f387185)
 
 
