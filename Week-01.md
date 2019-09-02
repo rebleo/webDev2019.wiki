@@ -1,6 +1,4 @@
 ##### Class 01 - Tuesday September 3 
-* Attendance
-* About Rebecca
 * Intro to Course
 * GitHub, Markdown + the Class Wiki
 ###### Assignment:
