@@ -10,10 +10,11 @@
 * Student Design Thinking Inspiration Presentations (2-3 min)
 
 ***
-###### Text Editors:
+###### Resources
+####### Text Editors:
 * [Atom](http://www.atom.io)
 * [Sublime](https://www.sublimetext.com/)
-###### HTML Resources
+####### HTML 
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 * [Code Academy](https://www.codecademy.com/learn/learn-html)
 * [W3 Schools](https://www.w3schools.com/html/)
