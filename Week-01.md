@@ -9,6 +9,12 @@
 ##### Class 02 - Thursday September 5 - ** Class Begins @ 1:30pm!**
 * Student Design Thinking Inspiration Presentations (2-3 min)
 
+***
+###### HTML Resources
+* [Code Academy](https://www.codecademy.com/learn/learn-html)
+* [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/HTML)
+* [Codeburst](https://codeburst.io/25-html-css-tutorials-6a864f387185)
+
 
 
  
