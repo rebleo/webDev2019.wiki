@@ -26,6 +26,6 @@
 
 ***
 ###### Student Work:
-* [Rebecca](http://www.google.com
+* [Rebecca](http://www.google.com)
 
  
