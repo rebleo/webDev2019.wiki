@@ -16,6 +16,6 @@
 * Raeva
 * George
 * Yining
-* Zixin
+* Zixin🐔
 * Peixuan
 * Jack
