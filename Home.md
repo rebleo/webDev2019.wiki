@@ -19,4 +19,4 @@
 * Zixin🐔
 * Peixuan 👾
 * Jack
-* [Nicolai](https://i.imgur.com/AJp2sYF.jpg)
+* [Nicolai](https://www.instagram.com/p/Bq0KEImgR_l/?utm_source=ig_web_copy_link)
