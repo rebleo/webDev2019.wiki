@@ -1,6 +1,6 @@
 ##### Class Participants
 * [Rebecca](http://www.github.com/rebleo/webDev2019)
-* rebecca![](http://www.oldobjectsnewideas.com/reb.jpg)
+* rebecca 😶🌲😶
 * Alexander
 * Ashley
 * Nicole Marie
