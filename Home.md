@@ -6,7 +6,7 @@
 * [Nicole](https://media.giphy.com/media/3og0ISkZa1FkmgmT4s/giphy.mp4) 🤪
 * Kyra-Lee
 * Brian
-* Gloria 🦋✨
+* Gloria
 * Nandita
 * Daniel
 * Theresa
@@ -19,4 +19,4 @@
 * Zixin🐔
 * Peixuan 👾
 * Jack
-* Nicolai (https://i.imgur.com/AJp2sYF.jpg)
+* [Nicolai](https://i.imgur.com/AJp2sYF.jpg)
