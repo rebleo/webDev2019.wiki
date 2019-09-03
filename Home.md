@@ -3,7 +3,7 @@
 * rebecca 😶🌲😶
 * Alexander
 * Ashley
-* Nicole Marie
+* [Nicole](https://media.giphy.com/media/3og0ISkZa1FkmgmT4s/giphy.mp4)
 * Kyra-Lee
 * Brian
 * Gloria
