@@ -1,7 +1,7 @@
 ##### Class Participants
 * [Rebecca](http://www.github.com/rebleo/webDev2019)
 * rebecca 😶🌲😶
-* Alexander
+* [Alexander](https://www.instagram.com/bausaus/) 😈 
 * [Ashley](https://files.gamebanana.com/img/ico/sprays/gir_happy.png)
 * [Nicole](https://media.giphy.com/media/3og0ISkZa1FkmgmT4s/giphy.mp4) 🤪
 * Kyra-Lee
