@@ -19,4 +19,4 @@
 * Zixin🐔
 * Peixuan 👾
 * Jack
-* Nicolai
+* Nicolai (https://i.imgur.com/AJp2sYF.jpg)
