@@ -12,7 +12,7 @@
 * Theresa
 * gina 🍀
 * Peiyan
-* Gabriel
+* Gabriel 🅱️ 
 * Raeva 🧡
 * George
 * Yining
