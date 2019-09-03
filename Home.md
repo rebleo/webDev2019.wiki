@@ -10,7 +10,7 @@
 * Nandita
 * Daniel
 * Theresa
-* Gina
+* Gina 🍀
 * Peiyan
 * Gabriel
 * Raeva
