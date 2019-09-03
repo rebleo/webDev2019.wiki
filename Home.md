@@ -14,7 +14,7 @@
 * Peiyan
 * Gabriel
 * Raeva
-* [George](https://i.pinimg.com/originals/84/fe/3c/84fe3c1e56067c748a3147702eedceeb.gif)
+* [George](https://i.pinimg.com/originals/84/fe/3c/84fe3c1e56067c748a3147702eedceeb.gif) 📉
 * Yining
 * Zixin🐔
 * Peixuan 👾
