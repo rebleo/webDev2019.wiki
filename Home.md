@@ -7,7 +7,7 @@
 * Kyra-Lee
 * Brian
 * Gloria
-* Nandita
+* Nandita 👍  
 * Daniel
 * Theresa
 * gina 🍀
