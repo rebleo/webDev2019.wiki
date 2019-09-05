@@ -21,7 +21,7 @@
 4. Open the text editor software you just downloaded + installed. Create a new file + name it: something.html
 5. Access the sample HTML code from the class  repository - [in the week00 "directory" here](https://github.com/rebleo/webDev2019/blob/master/week01/index.html). Either download or cut + paste the HTML into your something.html file. 
 6. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor. 
-7. Upload your screenshot to literally anywhere on the web. Using the resulting [url](https://www.google.com/search?hl=en&q=url), post the image of your work [by your name below](https://github.com/rebleo/webDev2019/wiki/Week-01#student-work) before 6pm on Monday September 9.
+7. Upload your screenshot to literally anywhere on the web. Make sure you Using the resulting [url](https://www.google.com/search?hl=en&q=url), post the image of your work [by your name below](https://github.com/rebleo/webDev2019/wiki/Week-01#student-work) before 6pm on Monday September 9.
 * Bonus Challenges: 
 1. add more HTML elements and/or CSS styling to your file. 
 2. From your finder - drag your something.html file into the browser, take a screenshot + include it next to the image of your raw HTML
@@ -39,6 +39,6 @@
 
 ***
 ###### Student Work:
-* [Rebecca](http://www.google.com)
+* [Rebecca](http://www.google.com)![](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small)
 
  
