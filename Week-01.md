@@ -15,8 +15,8 @@
 * HW Demo
 ###### Assignment for Tuesday:
 0. If you didn't get to it in class - create a Github username + email it to me. Make sure to respond to my request to collaborate.
-1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
-2. In a word processing software you're comfortable with - write 2-5 paragraphs reflecting on Ways of Seeing AND Understanding a Photograph. 
+1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972 (30 min)
+2. In a word processing software you're comfortable with - write 1-3 paragraphs reflecting on the above Berger text. 
 3. Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
 4. Open the text editor software you just downloaded + installed. Create a new file + name it: something.html
 5. Access the sample HTML code from the class  repository - [in the week00 "directory" here](https://github.com/rebleo/webDev2019/blob/master/week01/index.html). Either download or cut + paste the HTML into your something.html file. 
