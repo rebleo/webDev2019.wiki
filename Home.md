@@ -8,7 +8,7 @@
 * Brian
 * Gloria 🦋✨
 * Nandita 👍  
-* [Daniel] (https://preview.redd.it/s4d5ldon5pk31.png?width=960&crop=smart&auto=webp&s=692053693e337fd1197e9c072beb412aa8926922)
+* [Daniel](https://preview.redd.it/s4d5ldon5pk31.pngwidth=960&crop=smart&auto=webp&s=692053693e337fd1197e9c072beb412aa8926922)
 * Theresa
 * gina 🍀
 * [Peiyan](https://www.instagram.com/stfeyes/)🐋
