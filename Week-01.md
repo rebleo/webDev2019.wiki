@@ -40,6 +40,6 @@
 ***
 ###### Student Work:
 * [Rebecca](http://www.google.com)
-* Kyra-Lee ![](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small)
+* Kyra-Lee: code: ![](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small) + web page: ![](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small)
 
  
