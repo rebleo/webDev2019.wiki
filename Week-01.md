@@ -40,6 +40,6 @@
 ***
 ###### Student Work:
 * [Rebecca](http://www.google.com)
-* 
+* ![](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small)
 
  
