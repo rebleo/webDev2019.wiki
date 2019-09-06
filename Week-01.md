@@ -40,6 +40,5 @@
 ***
 ###### Student Work:
 * Rebecca - [raw HTML](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small) + [webpage](https://pbs.twimg.com/media/EDuoW15XkAAlGJz?format=jpg&name=large)
-
-
+* [George](https://i.imgur.com/eO1br1X.png)
  
