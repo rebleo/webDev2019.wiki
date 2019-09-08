@@ -42,4 +42,5 @@
 * Rebecca - [raw HTML](https://pbs.twimg.com/media/EDtn99nWkAAxHlu?format=png&name=small) + [webpage](https://pbs.twimg.com/media/EDuoW15XkAAlGJz?format=jpg&name=large)
 * [George](https://i.imgur.com/eO1br1X.png)
 * Lily - [raw HTML](https://drive.google.com/open?id=1MowWQs7UAzdc_A_MHc8jy9IVQOkz5jpo) + [webpage](https://drive.google.com/open?id=14-AqkTQe_qIQTiK502UWau1Dqnhgmita)
+* Jessy - [raw HTML]() + [webpage]()
  
