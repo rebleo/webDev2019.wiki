@@ -1,7 +1,8 @@
 ##### Class 03 - Tuesday September 10 
 * Design Thinking Presentations
 * Intro to Unix + the Command Line
-* HTML
+* Using a Text Editor to Create + Author HTML Files
+
 
 ###### Assignment:
 
