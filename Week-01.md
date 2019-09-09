@@ -44,4 +44,4 @@
 * Lily - [raw HTML](https://drive.google.com/open?id=1MowWQs7UAzdc_A_MHc8jy9IVQOkz5jpo) + [webpage](https://drive.google.com/open?id=14-AqkTQe_qIQTiK502UWau1Dqnhgmita)
 * Jessy - [raw HTML](https://imgur.com/NAtxoGU) + [webpage](https://imgur.com/ldLFGUg)
 * Jack - [raw HTML](https://imgur.com/ta2JZox) + [webpage](https://imgur.com/PF95W8d)
-* Kyra-Lee - [raw HTML](https://drive.google.com/file/d/1diPiGGkfQRq-YkcPDg8RpKXWmmlskIzH/view)+[webpage](file:///Users/kyra-leeharry/Documents/Firstwebpage.html)
+* Kyra-Lee - [raw HTML](https://drive.google.com/file/d/1diPiGGkfQRq-YkcPDg8RpKXWmmlskIzH/view)+[webpage](https://drive.google.com/file/d/1u7NO4_n9LCRGRaocRStXTR9DNBTPVPvE/view)
