@@ -44,7 +44,7 @@
 * Lily - [raw HTML](https://drive.google.com/open?id=1MowWQs7UAzdc_A_MHc8jy9IVQOkz5jpo) + [webpage](https://drive.google.com/open?id=14-AqkTQe_qIQTiK502UWau1Dqnhgmita)
 * Jessy - [raw HTML](https://imgur.com/NAtxoGU) + [webpage](https://imgur.com/ldLFGUg)
 * Jack - [raw HTML](https://imgur.com/ta2JZox) + [webpage](https://imgur.com/PF95W8d)
-* Kyra-Lee - [raw HTML](https://drive.google.com/file/d/1diPiGGkfQRq-YkcPDg8RpKXWmmlskIzH/view) + [webpage](https://drive.google.com/file/d/1u7NO4_n9LCRGRaocRStXTR9DNBTPVPvE/view)
+* Kyra-Lee - [raw HTML](https://drive.google.com/file/d/1diPiGGkfQRq-YkcPDg8RpKXWmmlskIzH/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1u7NO4_n9LCRGRaocRStXTR9DNBTPVPvE/view)
 * Raeva - [raw HTML](https://drive.google.com/file/d/1bclfn2dPbudB1GNWb4_he3jLmqjRKhTp/view?usp=sharing) +  [webpage](https://drive.google.com/file/d/1FwngFiMMU8BcpB4AGtFCduy8_WZSrtUB/view?usp=sharing)
 * Gloria - [raw HTML](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-9.05.50-PM.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-8.59.45-PM.png)
 * Nandita - [raw HTML](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/webdev2.png) + [webpage](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/wd2.png)
