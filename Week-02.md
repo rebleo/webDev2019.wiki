@@ -7,7 +7,7 @@
 * Intro to HTML
 
 ***
-###### Resources:
+###### [Resources](https://github.com/rebleo/webDev2019/blob/master/week02/week02.md)
 
 ###### Assignment:
 
