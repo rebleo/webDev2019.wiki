@@ -11,7 +11,7 @@
 
 ###### Assignment (for Thursday):
 * Finish the Fridge exercise. Zip your project folder + email it to me at: rebleo@nyu.edu
-* If you have a Windows Machine: Download + Install Python. Download step by step [Instructions](https://github.com/rebleo/intrntWeb_LC/blob/master/week02/week2windows.pdf)
+* If you have a Windows Machine: Download + Install [Python](https://www.python.org/downloads/windows/). Download step by step [Instructions](https://github.com/rebleo/intrntWeb_LC/blob/master/week02/week2windows.pdf)
 ###### Assignment (for Monday):
 * Read:   
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
