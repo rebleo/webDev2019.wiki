@@ -54,4 +54,4 @@
 * Ashley - [raw HTML](https://drive.google.com/open?id=1yXuZJ7Tmsw_xMMzQnR6HkgGW2_MhFJII) + [raw CSS](https://drive.google.com/open?id=1bb6ikX0wrPMeUnj6U40Qc4d6yDKT882w) + [webpage](https://drive.google.com/open?id=11lx6bFr3wqzcJErzWY982io9ppgn3wGL)
 * Nicole - [raw HTML](https://drive.google.com/file/d/1PJ3T-ixav5uilMR7oZsH-UPqDoG797fv/view?usp=sharing) + [webpage](https://drive.google.com/file/d/11odfUx6N8rJr4yKo4noKYZ6feS3X69nG/view?usp=sharing)
 * Peiyan - [raw HTML](https://drive.google.com/file/d/1uXBqPWkk2d8lb9Q1AVEes-agpCSYcihL/view) + [webpage](https://drive.google.com/file/d/1K5DwbOQ5x2k72Gy2lRMcOPlCQL4V5HfO/view)
-* Nicolai - [raw HTML](https://drive.google.com/open?id=1bclfn2dPbudB1GNWb4_he3jLmqjRKhTp) + [Webpage]
+* Nicolai - [raw HTML](https://drive.google.com/open?id=1bclfn2dPbudB1GNWb4_he3jLmqjRKhTp) + [Webpage](file:///C:/Users/nicol/Desktop/Something2.html)
