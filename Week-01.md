@@ -51,4 +51,4 @@
 * Daniel - [raw HTML](https://drive.google.com/file/d/1TfK6KiC_8E7zOhba6n52PMdHF98e1ymE/view) + [webpage](https://drive.google.com/file/d/1L9nRnMczyGz8kLpe2TVSLv9Y6hkZRK_1/view)
 * Gabriel - [raw HTML](https://drive.google.com/file/d/1-kBJEItXzJKQqmhCkVJtsWAEwDETYJqP/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1BvGTQs_-ApmiclimUCKbZZTdL2jlKpoR/view?usp=sharing)
 * Ashley - [raw HTML](https://drive.google.com/open?id=1yXuZJ7Tmsw_xMMzQnR6HkgGW2_MhFJII) + [raw CSS](https://drive.google.com/open?id=1bb6ikX0wrPMeUnj6U40Qc4d6yDKT882w) + [webpage](https://drive.google.com/open?id=11lx6bFr3wqzcJErzWY982io9ppgn3wGL)
-* Nicole - [raw HTML](https://drive.google.com/file/d/1PJ3T-ixav5uilMR7oZsH-UPqDoG797fv/view?usp=sharing) + [webpage] (https://drive.google.com/file/d/11odfUx6N8rJr4yKo4noKYZ6feS3X69nG/view?usp=sharing)
+* Nicole - [raw HTML](https://drive.google.com/file/d/1PJ3T-ixav5uilMR7oZsH-UPqDoG797fv/view?usp=sharing) + [webpage](https://drive.google.com/file/d/11odfUx6N8rJr4yKo4noKYZ6feS3X69nG/view?usp=sharing)
