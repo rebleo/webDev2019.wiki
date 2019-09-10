@@ -46,4 +46,4 @@
 * Jack - [raw HTML](https://imgur.com/ta2JZox) + [webpage](https://imgur.com/PF95W8d)
 * Kyra-Lee - [raw HTML](https://drive.google.com/file/d/1diPiGGkfQRq-YkcPDg8RpKXWmmlskIzH/view) + [webpage](https://drive.google.com/file/d/1u7NO4_n9LCRGRaocRStXTR9DNBTPVPvE/view)
 * Raeva - [raw HTML](https://drive.google.com/file/d/1bclfn2dPbudB1GNWb4_he3jLmqjRKhTp/view?usp=sharing) +  [webpage](https://drive.google.com/file/d/1FwngFiMMU8BcpB4AGtFCduy8_WZSrtUB/view?usp=sharing)
-* Gloria - [raw HTML](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-8.25.44-PM.png)
+* Gloria - [raw HTML](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-8.58.11-PM-768x479.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-8.58.11-PM-768x479.png)
