@@ -1,5 +1,5 @@
 ##### Class 03 - Tuesday September 10 
-* Design Thinking Presentations
+* Finish Design Thinking Presentations
 * Discuss Ways of Seeing Responses
 * Intro to Unix + the Command Line
   * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
