@@ -1,13 +1,18 @@
 ##### Class 03 - Tuesday September 10 
 * Design Thinking Presentations
+* Discuss Ways of Seeing Responses
 * Intro to Unix + the Command Line
-* Using a Text Editor to Create + Author HTML Files
+  * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
+* Web Dev Workflow - Authoring HTML w/ a Text Editor, Running a Local Server + Live Editing in the Browser
+* Intro to HTML
 
+***
+###### Resources:
 
 ###### Assignment:
 
 ##### Class 04 - Thursday September 12
-* 
+* Intro: Web as Medium
+* HTML
+* Intro to CSS
 
-***
-###### Resources
