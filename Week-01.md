@@ -49,4 +49,4 @@
 * Gloria - [raw HTML](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-9.05.50-PM.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-8.59.45-PM.png)
 * Daniel - [raw HTML](https://drive.google.com/file/d/1TfK6KiC_8E7zOhba6n52PMdHF98e1ymE/view) + [webpage](https://drive.google.com/file/d/1L9nRnMczyGz8kLpe2TVSLv9Y6hkZRK_1/view)
 * Gabriel - [raw HTML](https://drive.google.com/file/d/1-kBJEItXzJKQqmhCkVJtsWAEwDETYJqP/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1BvGTQs_-ApmiclimUCKbZZTdL2jlKpoR/view?usp=sharing)
-* Ashley - [raw HTML](https://drive.google.com/open?id=1yXuZJ7Tmsw_xMMzQnR6HkgGW2_MhFJII) + [raw CSS] (https://drive.google.com/open?id=1bb6ikX0wrPMeUnj6U40Qc4d6yDKT882w) + [webpage] (https://drive.google.com/open?id=11lx6bFr3wqzcJErzWY982io9ppgn3wGL)
+* Ashley - [raw HTML](https://drive.google.com/open?id=1yXuZJ7Tmsw_xMMzQnR6HkgGW2_MhFJII) + [raw CSS](https://drive.google.com/open?id=1bb6ikX0wrPMeUnj6U40Qc4d6yDKT882w) + [webpage](https://drive.google.com/open?id=11lx6bFr3wqzcJErzWY982io9ppgn3wGL)
