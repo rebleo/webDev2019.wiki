@@ -48,7 +48,7 @@
 * Raeva - [raw HTML](https://drive.google.com/file/d/1bclfn2dPbudB1GNWb4_he3jLmqjRKhTp/view?usp=sharing) +  [webpage](https://drive.google.com/file/d/1FwngFiMMU8BcpB4AGtFCduy8_WZSrtUB/view?usp=sharing)
 * Gloria - [raw HTML](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-9.05.50-PM.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-09-at-8.59.45-PM.png)
 * Nandita - [raw HTML](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/webdev2.png) + [webpage](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/wd2.png)
-* Daniel - [raw HTML](https://drive.google.com/file/d/1TfK6KiC_8E7zOhba6n52PMdHF98e1ymE/view) + [webpage](https://drive.google.com/file/d/1L9nRnMczyGz8kLpe2TVSLv9Y6hkZRK_1/view)
+* Daniel - [raw HTML](https://i.imgur.com/uUpubeZ.png) + [webpage](https://i.imgur.com/whxOGbX.png)
 * Gabriel - [raw HTML](https://drive.google.com/file/d/1-kBJEItXzJKQqmhCkVJtsWAEwDETYJqP/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1BvGTQs_-ApmiclimUCKbZZTdL2jlKpoR/view?usp=sharing)
 * gina - [raw HTML](https://drive.google.com/file/d/1Zmj1Te7nms9Niv77MKTm365qtfdTc-h3/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1zCLgl15JDKOPn8uVYdCvW8KXqRLsB3dM/view?usp=sharing)
 * Ashley - [raw HTML](https://drive.google.com/open?id=1yXuZJ7Tmsw_xMMzQnR6HkgGW2_MhFJII) + [raw CSS](https://drive.google.com/open?id=1bb6ikX0wrPMeUnj6U40Qc4d6yDKT882w) + [webpage](https://drive.google.com/open?id=11lx6bFr3wqzcJErzWY982io9ppgn3wGL)
