@@ -30,7 +30,7 @@
 * Take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below](https://github.com/rebleo/webDev2019/wiki/Week-02#student-work) before 6pm on Monday September 16. 
 
 ###### Student Work:
-* 
+* George - [(code)](https://i.imgur.com/U0TNx9B.png) [(browser)](https://i.imgur.com/O3lUKkl.png)
 *
 *
 
