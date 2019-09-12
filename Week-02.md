@@ -5,13 +5,13 @@
   * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
 
 
-***
-###### [Week 2 Resources](https://github.com/rebleo/webDev2019/blob/master/week02/week02.md)
-
 ###### Assignment (for Thursday):
 * Finish the Fridge exercise. Zip your project folder + email it to me at: rebleo@nyu.edu
 * If you have a Windows Machine: Download + Install [Python](https://www.python.org/downloads/windows/). Download step by step [Instructions](https://github.com/rebleo/intrntWeb_LC/blob/master/week02/week2windows.pdf)
+***
 
+###### [Week 2 Resources](https://github.com/rebleo/webDev2019/blob/master/week02/week02.md)
+***
 ##### Class 04 - Thursday September 12
 * Web Dev Workflow - Authoring HTML w/ a Text Editor, Running a Local Server + Live Editing in the Browser
 * Intro to HTML
