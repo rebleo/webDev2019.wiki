@@ -22,7 +22,6 @@
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners Lee, 2010 
 * Write 1-3 paragraphs reflecting on the above texts + use as content for your next HTML page. 
-* Using the command line create a directory that will become your class blog + begin creating sub directories to hold your web pages.
 * Create a new HTML document + add in your response to the reading. Add at least **five ** HTML elements not represented by last week's sample html. Two must be HTML 5 elements. 
 * Using a local HTTP Server, get your code running in the browser.
 * Take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below]() before 6pm on Monday September 16. 
