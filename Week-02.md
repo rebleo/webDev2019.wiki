@@ -27,10 +27,9 @@
 * Write 1-3 paragraphs reflecting on the above texts + use as content for your next HTML page. 
 * Create a new HTML document + add in your response to the reading. Add at least **five ** HTML elements not represented by last week's sample html. Two must be HTML 5 elements. 
 * Using a local HTTP Server, get your code running in the browser.
-* Take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below]() before 6pm on Monday September 16. 
+* Take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below](https://github.com/rebleo/webDev2019/wiki/Week-02#student-work) before 6pm on Monday September 16. 
 
 ###### Student Work:
-Assignment Two
 * 
 *
 *
