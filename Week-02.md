@@ -10,7 +10,10 @@
 * If you have a Windows Machine: Download + Install [Python](https://www.python.org/downloads/windows/). Download step by step [Instructions](https://github.com/rebleo/intrntWeb_LC/blob/master/week02/week2windows.pdf)
 ***
 
-###### [Week 2 Resources](https://github.com/rebleo/webDev2019/blob/master/week02/week02.md)
+###### Week 2 Resources:
+* [HTML References](https://github.com/rebleo/webDev2019/blob/master/week02/week02.md)
+* [Week 2 Code + Notes](https://github.com/rebleo/webDev2019/tree/master/week02)
+
 ***
 ##### Class 04 - Thursday September 12
 * Web Dev Workflow - Authoring HTML w/ a Text Editor, Running a Local Server + Live Editing in the Browser
