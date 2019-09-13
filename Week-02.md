@@ -31,6 +31,6 @@
 
 ###### Student Work:
 * George - [(code)](https://i.imgur.com/U0TNx9B.png) [(browser)](https://i.imgur.com/O3lUKkl.png)
-*
+* Jessy - [(code)](https://imgur.com/pW2cX5R) [(browser)](https://imgur.com/8VCEJY2)
 *
 
