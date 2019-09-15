@@ -34,4 +34,4 @@
 * Jessy - [(code)](https://imgur.com/pW2cX5R) [(browser)](https://imgur.com/8VCEJY2)
 * Kyra-Lee - [(code part 1)](https://drive.google.com/file/d/1XrbW0RGe9YH4teqxlSsJeJai11LUirKS/view) + [(code part 2)](https://drive.google.com/file/d/1peWN-gMI_LnhP4YwhopK4g8IAEg73hz9/view) = [(browser)](https://drive.google.com/file/d/1ghKcYtmSahuQc1L_ObNA-TOVGwmuA8qP/view)
 * Gabriel - [(browser)](https://i.imgur.com/22L1E6u.png?1) [(code)](https://i.imgur.com/tmW1iEN.png)
-* Lily - [html](https://drive.google.com/file/d/1m6tA9yrPHlflea-AQRdyo2d65qU5K0uM/view?usp=sharing)+[css](https://drive.google.com/file/d/1FX0hJRnKnw47ryXECUw0o-0iZnRuqjaH/view?usp=sharing)+[webpage](https://drive.google.com/open?id=1aZjWENwbpKH0YTihywStYlZ9YUM9MqK2)
+* Lily - [html](https://drive.google.com/file/d/1m6tA9yrPHlflea-AQRdyo2d65qU5K0uM/view?usp=sharing) + [css](https://drive.google.com/file/d/1FX0hJRnKnw47ryXECUw0o-0iZnRuqjaH/view?usp=sharing) + [webpage](https://drive.google.com/open?id=1aZjWENwbpKH0YTihywStYlZ9YUM9MqK2)
