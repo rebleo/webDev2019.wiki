@@ -32,5 +32,5 @@
 ###### Student Work:
 * George - [(code)](https://i.imgur.com/U0TNx9B.png) [(browser)](https://i.imgur.com/O3lUKkl.png)
 * Jessy - [(code)](https://imgur.com/pW2cX5R) [(browser)](https://imgur.com/8VCEJY2)
-* Kyra-Lee - [(code part 1)] (https://drive.google.com/file/d/1XrbW0RGe9YH4teqxlSsJeJai11LUirKS/view) + [(code part 2)] (https://drive.google.com/file/d/1peWN-gMI_LnhP4YwhopK4g8IAEg73hz9/view) + [(browser)] (https://drive.google.com/file/d/1ghKcYtmSahuQc1L_ObNA-TOVGwmuA8qP/view)
+* Kyra-Lee - [(code part 1)](https://drive.google.com/file/d/1XrbW0RGe9YH4teqxlSsJeJai11LUirKS/view) + [(code part 2)](https://drive.google.com/file/d/1peWN-gMI_LnhP4YwhopK4g8IAEg73hz9/view) + [(browser)](https://drive.google.com/file/d/1ghKcYtmSahuQc1L_ObNA-TOVGwmuA8qP/view)
 
