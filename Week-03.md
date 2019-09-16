@@ -10,6 +10,7 @@ For Thursday:
 2. Using writing/drawing utensils + paper - create a wireframe for yr self portrait. Think about what colors, fonts + media elements you might want to include + include them the best you can in your sketch. 
 
 ##### Class 06 - Thursday September 19
+* Discuss HW
 * More CSS
 
 ***
