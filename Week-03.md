@@ -8,6 +8,7 @@
 For Thursday:
 1. Using writing/drawing utensils + paper - create a site map for yr class site		
 2. Using writing/drawing utensils + paper - create a wireframe for yr self portrait. Think about what colors, fonts + media elements you might want to include + include them the best you can in your sketch. 
+3. Bring your sketchs to class + be prepared to discuss them with your classmates
 
 ##### Class 06 - Thursday September 19
 * Discuss HW
