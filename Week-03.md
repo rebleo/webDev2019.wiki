@@ -6,7 +6,7 @@
 ***
 
 ###### Resources
-* CSS Reference Links
+* [CSS Reference Links])(https://github.com/rebleo/webDev2019/blob/master/week03/week03.md)
 * [Graph Paper](https://incompetech.com/graphpaper/)
 
 
