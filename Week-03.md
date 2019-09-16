@@ -3,6 +3,8 @@
 * Review: Demo WebDev Workflow w/ a local HTTP Server using Python
 * Intro to CSS
 
+***
+
 ###### Resources
 * CSS Reference Links
 * [Graph Paper](https://incompetech.com/graphpaper/)
@@ -18,7 +20,5 @@ For Thursday:
 * Discuss HW
 * More CSS
 
-***
-###### Resources
-* CSS Reference Links
-* [Graph Paper](https://incompetech.com/graphpaper/)
+
+
