@@ -3,6 +3,10 @@
 * Review: Demo WebDev Workflow w/ a local HTTP Server using Python
 * Intro to CSS
 
+###### Resources
+* CSS Reference Links
+* [Graph Paper](https://incompetech.com/graphpaper/)
+
 ###### Assignment:
 * Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Host your self portrait on your class site + post a link to it below. Self portrait sites will be due on Monday. 
 For Thursday:
@@ -16,3 +20,5 @@ For Thursday:
 
 ***
 ###### Resources
+* CSS Reference Links
+* [Graph Paper](https://incompetech.com/graphpaper/)
