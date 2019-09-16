@@ -39,3 +39,4 @@
 * Ashia - [webpage, code, and blog post](https://imgur.com/gallery/4f6U9ry)
 * Raeva - [(Code and Page)](https://drive.google.com/open?id=1nelgXBmqdAgUyTbWmiBeMUKPTCGR9Lq3)
 * Ashley - html + css + webpage
+* Gloria - [html](  ) + [webpage](   )
