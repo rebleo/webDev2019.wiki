@@ -9,6 +9,7 @@
 * CSS Reference Links
 * [Graph Paper](https://incompetech.com/graphpaper/)
 * [Install Git on Yr Machine](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
 ***
 ###### Assignment:
 * Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Self portrait sites will be due on Monday. 
