@@ -38,3 +38,4 @@
 * Jack - [code](https://imgur.com/rJHUrTN) + [web](https://imgur.com/E6ozk9a)
 * Ashia - [webpage, code, and blog post](https://imgur.com/gallery/4f6U9ry)
 * Raeva - [(Code and Page)](https://drive.google.com/open?id=1nelgXBmqdAgUyTbWmiBeMUKPTCGR9Lq3)
+* Ashley - html + css + webpage
