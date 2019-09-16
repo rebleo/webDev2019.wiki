@@ -39,4 +39,4 @@
 * Ashia - [webpage, code, and blog post](https://imgur.com/gallery/4f6U9ry)
 * Raeva - [(Code and Page)](https://drive.google.com/open?id=1nelgXBmqdAgUyTbWmiBeMUKPTCGR9Lq3)
 * Ashley - html + css + webpage
-* Gloria - [html](  ) + [webpage](   )
+* Gloria - [html](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-16-at-4.01.20-PM.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-16-at-4.00.55-PM.png)
