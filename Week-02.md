@@ -45,3 +45,4 @@
 * Daniel - [html, css, and website](https://imgur.com/a/5iuDsvS)
 * Peiyan - [html](https://drive.google.com/file/d/1QaPLfzji-1XN9e_UqOIaDfESPCgrL7z_/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1wenz4Hbbap6STFhS22KbPmNBEunR7-Ml/view?usp=sharing)
 * Nandita - [html]() + [webpage]()
+*Nicole - [html](https://drive.google.com/open?id=1wd8zVueUHiMMqTXATjPgE8Dd8Jst0kzM) + [css](https://drive.google.com/file/d/1aQTqwiDKoUb7_aaTfcAcdhaOM76Hklcl/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1GRryCeuBGa5OMq8PL3q-i3PHt2YeopkW/view?usp=sharing)
