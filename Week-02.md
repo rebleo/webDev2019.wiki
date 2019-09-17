@@ -42,3 +42,4 @@
 * Gloria - [html](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-16-at-4.01.20-PM.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-16-at-4.00.55-PM.png)
 * gina - [html](https://drive.google.com/file/d/1nCrmni5pvoRRxsrSARcdkmIyT3Usqake/view?usp=sharing) + [web](https://drive.google.com/file/d/1_oGkHjgWcKkVRXNva8rOKCgZ-BK93S3x/view?usp=sharing)
 * Nicolai C - [html](https://drive.google.com/file/d/13jDsepXwg0EiyO6n_ZWPDbTFuPX1encP/view?usp=sharing) + [web]
+* Daniel - [html, css, and website](https://imgur.com/a/5iuDsvS)
