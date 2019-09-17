@@ -21,7 +21,8 @@ For Thursday:
 ***
 ##### Class 06 - Thursday September 19
 * Discuss HW
-* More CSS
+* CSS Positioning
+* 
 
 
 
