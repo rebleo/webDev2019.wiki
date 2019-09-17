@@ -10,7 +10,6 @@
 * [CSS Reference Links](https://github.com/rebleo/webDev2019/blob/master/week03/week03.md)
 * [Graph Paper](https://incompetech.com/graphpaper/)
 
-
 ***
 ###### Assignment:
 * Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Self portrait sites will be due on Monday. 
