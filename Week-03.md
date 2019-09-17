@@ -2,6 +2,7 @@
 * Discuss Readings + HW
 * Review: Demo WebDev Workflow w/ a local HTTP Server using Python
 * Intro to CSS
+* Web as Self Portrait
 
 ***
 
