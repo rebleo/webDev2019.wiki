@@ -8,6 +8,8 @@
 
 ###### Resources
 * [CSS Reference Links](https://github.com/rebleo/webDev2019/blob/master/week03/week03.md)
+* [CSS Class Notes](https://github.com/rebleo/webDev2019/blob/master/week03/week03.pdf)
+* [CSS Code](https://github.com/rebleo/webDev2019/tree/master/week03)
 * [Graph Paper](https://incompetech.com/graphpaper/)
 
 ***
