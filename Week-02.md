@@ -44,5 +44,5 @@
 * Nicolai C - [html](https://drive.google.com/file/d/13jDsepXwg0EiyO6n_ZWPDbTFuPX1encP/view?usp=sharing) + [web]
 * Daniel - [html, css, and website](https://imgur.com/a/5iuDsvS)
 * Peiyan - [html](https://drive.google.com/file/d/1QaPLfzji-1XN9e_UqOIaDfESPCgrL7z_/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1wenz4Hbbap6STFhS22KbPmNBEunR7-Ml/view?usp=sharing)
-* Nandita - [html]() + [webpage]()
+* Nandita - [html](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/html.png) + [webpage](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/website.png)
 * Nicole - [html](https://drive.google.com/open?id=1wd8zVueUHiMMqTXATjPgE8Dd8Jst0kzM) + [css](https://drive.google.com/file/d/1ciow3lcELrBh4tpGg6V55gIOVIIRUU7c/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1oHqechFjLjdNto1mLR2ZJXnk6-vsjLrL/view?usp=sharing)
