@@ -41,7 +41,7 @@
 * Ashley - [html](https://drive.google.com/open?id=1jhg-bseMqD2WypyrvyFxZLB-2WIgySKz) + [css](https://drive.google.com/open?id=1ENemFDFy2NTHWyznN7TlBIgnnycTHtd4) + [webpage](https://drive.google.com/open?id=1ATwh7xt4rWXuqnyXkUnC2XKzsbNI9Fkx)
 * Gloria - [html](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-17-at-11.51.04-AM.png) + [webpage](https://s18798.pcdn.co/glokim/wp-content/uploads/sites/12127/2019/09/Screen-Shot-2019-09-17-at-11.53.46-AM.png)
 * gina - [html](https://drive.google.com/file/d/1nCrmni5pvoRRxsrSARcdkmIyT3Usqake/view?usp=sharing) + [web](https://drive.google.com/file/d/1_oGkHjgWcKkVRXNva8rOKCgZ-BK93S3x/view?usp=sharing)
-* Nicolai C - [html](https://drive.google.com/file/d/13jDsepXwg0EiyO6n_ZWPDbTFuPX1encP/view?usp=sharing) + [web]
+* Nicolai C - [html](https://drive.google.com/file/d/13jDsepXwg0EiyO6n_ZWPDbTFuPX1encP/view?usp=sharing) + [web](https://drive.google.com/file/d/1kak9M9WCWyukXAuxlCxMHTv_0bHowd4F/view?usp=sharing)
 * Daniel - [html, css, and website](https://imgur.com/a/5iuDsvS)
 * Peiyan - [html](https://drive.google.com/file/d/1QaPLfzji-1XN9e_UqOIaDfESPCgrL7z_/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1wenz4Hbbap6STFhS22KbPmNBEunR7-Ml/view?usp=sharing)
 * Nandita - [html](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/html.png) + [webpage](https://s18798.pcdn.co/nandita/wp-content/uploads/sites/12307/2019/09/website.png)
