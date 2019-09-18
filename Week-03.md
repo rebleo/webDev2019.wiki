@@ -9,7 +9,7 @@
 ###### Resources
 * [CSS Reference Links](https://github.com/rebleo/webDev2019/blob/master/week03/week03.md)
 * [Class Code + Notes](https://github.com/rebleo/webDev2019/tree/master/week03)
-* [Graph Paper](https://incompetech.com/graphpaper/)
+* [Github Pages](https://pages.github.com/)
 
 ***
 ###### Assignment:
