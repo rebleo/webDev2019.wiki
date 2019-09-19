@@ -18,8 +18,8 @@
 1. Using writing/drawing utensils + paper - create a site map for yr class site		
 2. Using writing/drawing utensils + paper - create a wireframe for yr self portrait. Think about what colors, fonts + media elements you might want to include + include them the best you can in your sketch. 
 3. Bring your sketches to class + be prepared to discuss them with your classmates
-###### For Monday:
-Code your interactive self portrait. Your website should include:
+###### For Tuesday (post or email before 6pm Monday!):
+1. Code your interactive self portrait. Your website should include:
 * An external CSS stylesheet
 * Three HTML files
 * Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
@@ -29,6 +29,9 @@ Code your interactive self portrait. Your website should include:
 * The use of at least one id
 * At least 2 instances of a class
 * Use your stylesheet to apply style to all 3 pages.
+2. a) If you regularly push code to git - [set up a Github pages repo](https://pages.github.com/) + push yr class site including your self portrait. Post a link to your self portrait by your name below. 
+b) If you have never pushed code in yr life - that's okay! Please compress yr website directory into a zip file + [email it to me](rebleo@nyu.edu) before 6pm Monday the 23rd.
+ 
 
 ***
 ##### Class 06 - Thursday September 19
