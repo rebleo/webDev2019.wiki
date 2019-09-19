@@ -25,7 +25,7 @@ Code your interactive self portrait. Your website should include:
 * Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
 * At least one image, video, audio and/or iframe tag
 * At least one logical semantic tag
-* Tee use of at least one id
+* The use of at least one id
 * At least 2 instances of a class
 
 Your other 2 pages do not need extensive content, but there should be some basic content to view. Use your stylesheet to apply style to all 3 pages.
