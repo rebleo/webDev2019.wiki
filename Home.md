@@ -8,15 +8,13 @@
 * Gloria 🦋✨
 * Nandita 👍  
 * Daniel
-* Theresa
 * gina 🍀
 * Peiyan 🐋
 * Gabriel
 * Raeva 🌙
 * [George](https://i.pinimg.com/originals/84/fe/3c/84fe3c1e56067c748a3147702eedceeb.gif) 📈
-* [Ashia](https://i.pinimg.com/originals/4e/92/4f/4e924f1721e9eba0166db519bacfa7e9.png)🦋
-* Yining
 * Zixin🐔
+* [Ashia](https://i.pinimg.com/originals/4e/92/4f/4e924f1721e9eba0166db519bacfa7e9.png)🦋
 * Peixuan 👾
 * Jack
 * [Nicolai](https://preview.redd.it/h05erp67miv21.gif?format=mp4&s=a1f6eb4cd4eb25be1919a8fa07653a86985ce02c)
