@@ -12,13 +12,13 @@
 * [Github Pages](https://pages.github.com/)
 
 ***
-###### Assignment:
+##### Assignment:
 * Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Self portrait sites will be due on Monday. 
-For Thursday:
+###### For Thursday:
 1. Using writing/drawing utensils + paper - create a site map for yr class site		
 2. Using writing/drawing utensils + paper - create a wireframe for yr self portrait. Think about what colors, fonts + media elements you might want to include + include them the best you can in your sketch. 
 3. Bring your sketches to class + be prepared to discuss them with your classmates
-For Monday:
+###### For Monday:
 Code your self portrait. Your website should include:
 * An external CSS stylesheet
 * Three HTML files
