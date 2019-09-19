@@ -24,11 +24,11 @@ Code your interactive self portrait. Your website should include:
 * Three HTML files
 * Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
 * At least one image, video, audio and/or iframe tag
+* Consideration of text. Let's try to stay away from, "Hi I'm Rebecca. I study at IDM. I have a cat named Stevie." + instead try to use this rectangle-based, interactive form as a storytelling device with text + media. The old saying, "don't tell us - show us."
 * At least one logical semantic tag
 * The use of at least one id
 * At least 2 instances of a class
-
-Your other 2 pages do not need extensive content, but there should be some experience for the viewer. Use your stylesheet to apply style to all 3 pages.
+* Use your stylesheet to apply style to all 3 pages.
 
 ***
 ##### Class 06 - Thursday September 19
