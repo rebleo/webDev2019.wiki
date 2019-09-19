@@ -17,7 +17,18 @@
 For Thursday:
 1. Using writing/drawing utensils + paper - create a site map for yr class site		
 2. Using writing/drawing utensils + paper - create a wireframe for yr self portrait. Think about what colors, fonts + media elements you might want to include + include them the best you can in your sketch. 
-3. Bring your sketchs to class + be prepared to discuss them with your classmates
+3. Bring your sketches to class + be prepared to discuss them with your classmates
+For Monday:
+Code your self portrait. Your website should include:
+* An external CSS stylesheet
+* Three HTML files
+* Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
+* At least one image, video, audio and/or iframe tag
+* At least one logical semantic tag
+* Tee use of at least one id
+* At least 2 instances of a class
+
+Your other 2 pages do not need extensive content, but there should be some basic content to view. Use your stylesheet to apply style to all 3 pages.
 
 ***
 ##### Class 06 - Thursday September 19
