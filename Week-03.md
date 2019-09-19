@@ -28,13 +28,16 @@ Code your interactive self portrait. Your website should include:
 * The use of at least one id
 * At least 2 instances of a class
 
-Your other 2 pages do not need extensive content, but there should be some basic content to view. Use your stylesheet to apply style to all 3 pages.
+Your other 2 pages do not need extensive content, but there should be some experience for the viewer. Use your stylesheet to apply style to all 3 pages.
 
 ***
 ##### Class 06 - Thursday September 19
 * Discuss Self Portrait Wireframes
+* Semantic HTML + some more tags
+* CSS Box Model
+* Font on the web
 * CSS Positioning
-* 
+
 
 
 
