@@ -56,4 +56,4 @@
 * Peiyan - [raw HTML](https://drive.google.com/file/d/1uXBqPWkk2d8lb9Q1AVEes-agpCSYcihL/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1K5DwbOQ5x2k72Gy2lRMcOPlCQL4V5HfO/view?usp=sharing)
 * Nicolai - [raw HTML](https://drive.google.com/file/d/1uHivRPj0vsjPIT-I0WY7OfQfLnKcOgej/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1zau4S-4PeW74tGOo9PXUpjD7gkAt-T4q/view?usp=sharing)
 * Ashia - [webpage and raw HTML](https://imgur.com/gallery/mtPoQrK)
-* Brian [raw HTML](https://www.icloud.com/iclouddrive/0zvzcPJeUhENLc7sZJaJjvBeQ#John_Berger_Reflection)
+* Brian [raw HTML](https://www.icloud.com/iclouddrive/0zvzcPJeUhENLc7sZJaJjvBeQ#John_Berger_Reflection) + [Website](https://www.icloud.com/iclouddrive/0MSPz32Z40b_gf8jpYzc1DjQw#%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2019-09-21_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_7.56.29)
