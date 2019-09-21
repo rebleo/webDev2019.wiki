@@ -56,4 +56,4 @@
 * Peiyan - [raw HTML](https://drive.google.com/file/d/1uXBqPWkk2d8lb9Q1AVEes-agpCSYcihL/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1K5DwbOQ5x2k72Gy2lRMcOPlCQL4V5HfO/view?usp=sharing)
 * Nicolai - [raw HTML](https://drive.google.com/file/d/1uHivRPj0vsjPIT-I0WY7OfQfLnKcOgej/view?usp=sharing) + [webpage](https://drive.google.com/file/d/1zau4S-4PeW74tGOo9PXUpjD7gkAt-T4q/view?usp=sharing)
 * Ashia - [webpage and raw HTML](https://imgur.com/gallery/mtPoQrK)
-* Brian https://www.icloud.com/iclouddrive/0zvzcPJeUhENLc7sZJaJjvBeQ#John_Berger_Reflection
+* Brian [raw HTML](https://www.icloud.com/iclouddrive/0zvzcPJeUhENLc7sZJaJjvBeQ#John_Berger_Reflection)
