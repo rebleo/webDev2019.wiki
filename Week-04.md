@@ -5,6 +5,7 @@
 
 ###### Resources:
 * [Download Git](https://git-scm.com/downloads)
+* [Homebrew App Manager](https://brew.sh/)
 * [Github Pages](https://pages.github.com/)
 ###### Assignment:
 
