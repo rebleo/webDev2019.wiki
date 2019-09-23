@@ -38,7 +38,6 @@ b) If you have never pushed code in yr life - that's okay! Please compress yr we
 * Discuss Self Portrait Wireframes
 * Semantic HTML + some more tags
 * CSS Box Model
-* Font on the web
 * CSS Positioning
 
 ***
