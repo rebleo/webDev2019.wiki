@@ -2,6 +2,8 @@
 * Discuss Self Portrait Sites
 * Installing Git
 
+###### Resources:
+* [Github Pages](https://pages.github.com/)
 ###### Assignment:
 
 
