@@ -4,7 +4,7 @@
 * Font on the web
 
 ###### Resources:
-* [Download Git](h7p://git:scm.com/downloads)
+* [Download Git](https://git-scm.com/downloads)
 * [Github Pages](https://pages.github.com/)
 ###### Assignment:
 
