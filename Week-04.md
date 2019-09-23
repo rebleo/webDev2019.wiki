@@ -1,14 +1,17 @@
 ##### Class 07 - Tuesday September 24 
 * Discuss Self Portrait Sites
-* Installing Git
-* Font on the web
+* Git, Github + Github Pages
+* Git Studio
 
 ###### Resources:
 * [Download Git](https://git-scm.com/downloads)
 * [Homebrew App Manager](https://brew.sh/)
 * [Github Pages](https://pages.github.com/)
-###### Assignment:
 
+###### Assignment:
+* Get Git running on your machine. Create a repo titled: "myUsername.github.io" to act as yr site for this class - clone it to your local machine, add a "hello worlds!" index.html page + push it to yr repo. Check yr git status when you are done to make sure it says, "nothing to commit, working tree clean" 
+* In advance of publishing your class site, using a local HTTP server - clean up yr class website directory! When all three weeks are in proper order - push yr code to your github page!
+* Post a link to your class site by your name below. 
 
 ##### Class 08 - Thursday September 26
 * 
