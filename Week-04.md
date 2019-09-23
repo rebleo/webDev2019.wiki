@@ -14,7 +14,7 @@
 * Post a link to your class site by your name below. 
 
 ##### Class 08 - Thursday September 26
-* 
+* CSS Flex + Grid Display
 
-***
-###### Resources
+
+
