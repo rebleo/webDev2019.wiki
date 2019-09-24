@@ -19,5 +19,6 @@
 ##### Class 08 - Thursday September 26
 * CSS Flex + Grid Display
 
+* [Ashley](https://ashleydeo.github.io/)
 
 
