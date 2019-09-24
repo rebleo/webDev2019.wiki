@@ -21,5 +21,6 @@
 
 * [Ashley](https://ashleydeo.github.io/)
 * [Raeva](https://raevas.github.io/)
+* [Jessy](https://jessywwang.github.io)
 
 
