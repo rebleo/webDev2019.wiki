@@ -45,5 +45,5 @@ b) If you have never pushed code in yr life - that's okay! Please compress yr we
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/index.html)
 * [Gabriel](https://gabrielhub.github.io/webdev2019/) + [repo](https://github.com/GabrielHub/webdev2019)
 * [Peiyan](https://981015lpy.github.io/) + [repo](https://github.com/981015lpy/981015lpy.github.io)
-
+* [Gloria][repo](https://github.com/gloriakim1/GloriaK_Web-Dev.git)
 
