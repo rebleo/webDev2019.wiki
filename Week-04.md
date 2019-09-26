@@ -19,6 +19,7 @@
 ##### Class 08 - Thursday September 26
 * CSS Flex + Grid Display
 
+##### Student Sites:
 * [Ashley](https://ashleydeo.github.io/)
 * [Raeva](https://raevas.github.io/)
 * [Jessy](https://jessywwang.github.io)
