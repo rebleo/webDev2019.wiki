@@ -17,6 +17,8 @@
 * Post a link to your class site by your name below. 
 
 ##### Class 08 - Thursday September 26
+* Look at remaining Self Portraits
+* Git check in
 * CSS Flex + Grid Display
 
 ##### Student Sites:
