@@ -4,11 +4,14 @@
 * Git Studio
 
 ###### Resources:
+Git:
 * [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
 * [Download Git](https://git-scm.com/downloads)
 * [Homebrew App Manager](https://brew.sh/)
 * [SSH Key Steps](https://github.com/rebleo/webDev2019/blob/master/week04/week04.md)
 * [Github Pages](https://pages.github.com/)
+Design:
+* [Programming Design Systems](https://programmingdesignsystems.com/introduction/) - Rune Madsen
 
 ###### Assignment:
 * Get Git running on your machine + generate an ssh key so you can push code to Github.
