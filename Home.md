@@ -6,7 +6,7 @@
 * [Kyra-Lee](https://docs.google.com/presentation/d/1c6XVBLu4FAUV05d9d9HDyx9XuyLa8xYq5mmLuSxvlzM/edit?usp=sharing)  🌸 
 * Brian 😎😎
 * Gloria 🦋✨
-* Nandita 👍  
+* [Nandita](https://nandita118.github.io) 👍  
 * Daniel - [My website](http://ninjadan56.github.io)
 * [gina 🍀](https://gtl245.github.io/)
 * Peiyan 🐋
