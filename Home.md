@@ -8,7 +8,7 @@
 * Gloria 🦋✨
 * Nandita 👍  
 * Daniel - [My website](http://ninjadan56.github.io)
-* gina 🍀
+* [gina 🍀](https://gtl245.github.io/)
 * Peiyan 🐋
 * [Gabriel](https://gabrielhub.github.io/webdev2019/) + [repo](https://github.com/GabrielHub/webdev2019)
 * Raeva 🌙
