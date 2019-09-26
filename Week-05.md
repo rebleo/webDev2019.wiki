@@ -1,4 +1,5 @@
 ##### Class 09 - Tuesday October 1
+* Responsive Web Design
 * CSS Flexbox + Grids
 
 ###### Assignment:
@@ -9,7 +10,7 @@
 4. Use your reading response + any images you saved from the ImageNet Roulette research as content for the above code exercise. Create a new webpage + add to your web
 
 ##### Class 10 - Thursday October 3
-* 
+* Discuss ImageNet Roulette Web Responses
 
 ***
 ###### Resources
