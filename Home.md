@@ -7,7 +7,7 @@
 * Brian 😎😎
 * Gloria 🦋✨
 * Nandita 👍  
-* Daniel - [My website}(http://ninjadan56.github.io)
+* Daniel - [My website](http://ninjadan56.github.io)
 * gina 🍀
 * Peiyan 🐋
 * Gabriel
