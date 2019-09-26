@@ -22,7 +22,11 @@
 ##### Class 08 - Thursday September 26
 * Look at remaining Self Portraits
 * Git check in
-* CSS Flex + Grid Display
+* Design Day!!
+  * Color
+  * Grid Systems
+  * Scale
+  * Typography
 
 ##### [Week 05 Assignment:](https://github.com/rebleo/webDev2019/wiki/Week-05#assignment)
 * Before it is taken down TOMORROW!! on Friday the 27th: Play around with the ImageNet Roulette website - by Trevor Paglen + Kate Crawford. Be sure to right click on the resulting image, Open in a new tab + save to yr machine from there. 
