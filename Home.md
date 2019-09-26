@@ -10,7 +10,7 @@
 * Daniel - [My website](http://ninjadan56.github.io)
 * gina 🍀
 * Peiyan 🐋
-* [Gabriel](https://gabrielhub.github.io/webdev2019/)
+* [Gabriel](https://gabrielhub.github.io/webdev2019/) + [repo](https://github.com/GabrielHub/webdev2019)
 * Raeva 🌙
 * [George](https://i.pinimg.com/originals/84/fe/3c/84fe3c1e56067c748a3147702eedceeb.gif) 📈
 * Zixin🐔
