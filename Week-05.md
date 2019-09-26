@@ -1,7 +1,7 @@
 ##### Class 09 - Tuesday October 1
 * Discuss reading
 * Responsive Web Design
-* CSS Flexbox + Grids
+* CSS Flexbox
 
 ###### Assignment:
 0. Read: [‘Nerd,’ ‘Nonsmoker,’ ‘Wrongdoer’: How Might A.I. Label You?](https://www.nytimes.com/2019/09/20/arts/design/imagenet-trevor-paglen-ai-facial-recognition.html) - Cade Metz, 9/20/2019
@@ -12,6 +12,7 @@
 
 ##### Class 10 - Thursday October 3
 * Discuss ImageNet Roulette Web Responses
+* CSS Grids
 
 ***
 ###### Resources
