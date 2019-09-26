@@ -12,8 +12,7 @@
   * [Github Pages](https://pages.github.com/)
 * Design:
   * [Design Links](https://github.com/rebleo/webDev2019/blob/master/week04/week04.md#design-resources)
-  * [Programming Design Systems](https://programmingdesignsystems.com/introduction/) - Rune Madsen
-  * [Interaction of Color](https://www.amazon.com/Interaction-Color-Anniversary-Josef-Albers/dp/0300179359) - Josef Albers, 1963
+
 ###### Assignment:
 * Get Git running on your machine + generate an ssh key so you can push code to Github.
 * Create a repo titled: "myUsername.github.io" to act as yr site for this class - clone it to your local machine, add a "hello worlds!" index.html page + push it to yr repo. Check yr git status when you are done to make sure it says, "nothing to commit, working tree clean" 
