@@ -35,6 +35,7 @@
 * Post a link to your github pages, class site on the [home page of our wiki](https://github.com/rebleo/webDev2019/wiki).
 
 ##### Student Sites:
+* [Alex](https://ab6240.github.io/WebDevFall2019/)
 * [Ashley](https://ashleydeo.github.io/)
 * [Raeva](https://raevas.github.io/)
 * [Jessy](https://jessywwang.github.io)
