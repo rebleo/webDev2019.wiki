@@ -1,4 +1,5 @@
 ##### Class 09 - Tuesday October 1
+* Discuss reading
 * Responsive Web Design
 * CSS Flexbox + Grids
 
