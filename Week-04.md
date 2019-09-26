@@ -11,6 +11,7 @@
   * [SSH Key Steps](https://github.com/rebleo/webDev2019/blob/master/week04/week04.md)
   * [Github Pages](https://pages.github.com/)
 * Design:
+  * [Design Links](https://github.com/rebleo/webDev2019/blob/master/week04/week04.md#design-resources)
   * [Programming Design Systems](https://programmingdesignsystems.com/introduction/) - Rune Madsen
   * [Interaction of Color](https://www.amazon.com/Interaction-Color-Anniversary-Josef-Albers/dp/0300179359) - Josef Albers, 1963
 ###### Assignment:
