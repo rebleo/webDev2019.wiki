@@ -33,6 +33,7 @@
 * Before it is taken down TOMORROW!! on Friday the 27th: Play around with the ImageNet Roulette website - by Trevor Paglen + Kate Crawford. Be sure to right click on the resulting image, Open in a new tab + save to yr machine from there. 
 * Read: [‘Nerd,’ ‘Nonsmoker,’ ‘Wrongdoer’: How Might A.I. Label You?](https://www.nytimes.com/2019/09/20/arts/design/imagenet-trevor-paglen-ai-facial-recognition.html) - Cade Metz, 9/20/2019
 * Write a response to the reading + yr experience with the Image Net website. 1 - 3 paragraphs. (You'll be creating a new webpage for this assignment go [here](https://github.com/rebleo/webDev2019/wiki/Week-05#assignment) to view the rest...
+* Post a link to your github pages, class site on the [home page of our wiki](https://github.com/rebleo/webDev2019/wiki).
 
 ##### Student Sites:
 * [Ashley](https://ashleydeo.github.io/)
