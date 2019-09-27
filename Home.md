@@ -12,7 +12,7 @@
 * Peiyan 🐋
 * [Gabriel](https://gabrielhub.github.io/webdev2019/) + [repo](https://github.com/GabrielHub/webdev2019)
 * Raeva 🌙
-* [George](https://i.pinimg.com/originals/84/fe/3c/84fe3c1e56067c748a3147702eedceeb.gif) 📈
+* [George](https://geosot99.github.io/) 📈
 * Zixin(Jessy)[🐔](https://jessywwang.github.io)
 * [Ashia](https://i.pinimg.com/originals/4e/92/4f/4e924f1721e9eba0166db519bacfa7e9.png)🦋
 * Peixuan 👾
