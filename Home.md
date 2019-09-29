@@ -9,7 +9,7 @@
 * [Nandita](https://nandita118.github.io) 👍  
 * Daniel - [My website](http://ninjadan56.github.io)
 * [gina 🍀](https://gtl245.github.io/)
-* Peiyan 🐋
+* Peiyan 🐋- [My Class Website](https://981015lpy.github.io)
 * [Gabriel](https://gabrielhub.github.io/webdev2019/) + [repo](https://github.com/GabrielHub/webdev2019)
 * [Raeva](https://raevas.github.io/) 🌙
 * [George](https://geosot99.github.io/) 📈
