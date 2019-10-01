@@ -1,5 +1,4 @@
 ##### Class 09 - Tuesday October 1
-* Discuss reading
 * Review: Prototyping vs. Publishing yr Site
 * Review: Using Git, Github + Github Pages to host your class site
 * Responsive Web Design
@@ -15,7 +14,6 @@
 ###### ImageNet Response sites:
 * [Gabriel] (https://gabrielhub.github.io/webdev2019/assignments/week4/)
 
-
 ***
 ##### Class 10 - Thursday October 3
 * Discuss ImageNet Roulette Web Responses
@@ -23,4 +21,5 @@
 * Exercise:
   * [Flexbox Froggy](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
+
 
