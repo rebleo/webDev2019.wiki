@@ -28,3 +28,4 @@
 
 
 ##### [Week05 Resources](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
+* [Web Dev Books Download] (http://oldobjectsnewideas.com/_reading/_webDevBooks)
