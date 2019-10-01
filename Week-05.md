@@ -20,6 +20,7 @@
 * [Raeva](https://raevas.github.io/Week04_Site/)
 * [George](https://geosot99.github.io/5/)
 * [Brian] (https://briankangmh.github.io/Webpage/)
+* [Lily](https://lilyuuu.github.io/fall2019/WebDev/week04/index.html)
 
 ***
 ##### Class 10 - Thursday October 3
