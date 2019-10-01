@@ -44,4 +44,4 @@
 * [gina](https://gtl245.github.io)
 * [Gloria](https://gloriakim1.github.io)
 * [Daniel](https://ninjadan56.github.io)
-* [Kyra-Lee] (https://kyra-lee8.github.io/)
+* [Kyra-Lee](https://kyra-lee8.github.io/)
