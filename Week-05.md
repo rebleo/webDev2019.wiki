@@ -10,14 +10,12 @@
 1. Before it is taken down TOMORROW!! on Friday the 27th: Play around with the ImageNet Roulette website - by Trevor Paglen + Kate Crawford. Be sure to right click on the resulting image, Open in a new tab + save to yr machine from there. 
 2. Write a response to the reading + yr experience with the Image Net website. 1 - 3 paragraphs.
 3. Do this MDN [positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
-4. Use your reading response + any images you saved from the ImageNet Roulette research as content for the above code exercise. Create a new webpage + add to your web
+4. Use your reading response + any images you saved from the ImageNet Roulette research as content for the above code exercise. Create a new webpage + add to your class website. Post a link to this week's ImageNet Roulette Response / Float Web Page by your name below:
 
 ##### Class 10 - Thursday October 3
 * Discuss ImageNet Roulette Web Responses
 * CSS Grids
 
 ***
-###### Resources
-
-
+###### ImageNet Response sites:
 * [Gabriel] (https://gabrielhub.github.io/webdev2019/assignments/week4/)
