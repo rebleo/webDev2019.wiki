@@ -2,7 +2,7 @@
 * Rebecca 😶🌲😶- [My Web Development Class Website](http://rebleo.github.io)
 * [Alexander](https://www.instagram.com/bausaus/) 😈 
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/index.html)
-* [Nicole](https://media.giphy.com/media/3og0ISkZa1FkmgmT4s/giphy.mp4) 🤪
+* [Nicole](https://nicoleish.github.io/portait/) 🤪
 * [Kyra-Lee](https://docs.google.com/presentation/d/1c6XVBLu4FAUV05d9d9HDyx9XuyLa8xYq5mmLuSxvlzM/edit?usp=sharing)  🌸 
 * Brian 😎😎
 * [Gloria](https://gloriakim1.github.io) 🦋✨
