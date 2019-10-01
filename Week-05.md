@@ -18,7 +18,8 @@
 * [Nicole](https://nicoleish.github.io/webdev2019/imageNet.html)
 * [gina](https://gtl245.github.io/Week%204/week4.html)
 * [Raeva](https://raevas.github.io/Week04_Site/)
-* [George](https://geosot99.github.io/5/)
+* [George](https://geosot99.github.io/5/
+* [Brian] (https://briankangmh.github.io/Webpage/)
 
 ***
 ##### Class 10 - Thursday October 3
