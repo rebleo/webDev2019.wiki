@@ -1,5 +1,7 @@
 ##### Class 09 - Tuesday October 1
 * Discuss reading
+* Review: Prototyping vs. Publishing yr Site
+* Using Git, Github + Github Pages
 * Responsive Web Design
 * CSS Flexbox
 
