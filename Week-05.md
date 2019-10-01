@@ -16,6 +16,7 @@
 * [Gabriel] (https://gabrielhub.github.io/webdev2019/assignments/week4/)
 * [Ashley] (https://ashleydeo.github.io/Classes/WebDev/Week05/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/imageNet.html)
+* [gina](https://gtl245.github.io/Week%204/week4.html)
 
 ***
 ##### Class 10 - Thursday October 3
