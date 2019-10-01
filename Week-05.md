@@ -2,6 +2,7 @@
 * Review: Prototyping vs. Publishing yr Site
 * Review: Using Git, Github + Github Pages to host your class site
 * Responsive Web Design
+* Media Queries
 * CSS Flexbox
 
 ###### Assignment (post to wiki before 5pm Wednesday 10/2):
