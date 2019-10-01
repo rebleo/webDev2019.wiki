@@ -20,4 +20,7 @@
 ##### Class 10 - Thursday October 3
 * Discuss ImageNet Roulette Web Responses
 * CSS Grids
+* Exercise:
+  * [Flexbox Froggy](https://flexboxfroggy.com/)
+  * [Grid Garden](https://cssgridgarden.com/)
 
