@@ -17,6 +17,7 @@
 * [Ashley] (https://ashleydeo.github.io/Classes/WebDev/Week05/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/imageNet.html)
 * [gina](https://gtl245.github.io/Week%204/week4.html)
+* [Raeva](https://raevas.github.io/Week04_Site/)
 
 ***
 ##### Class 10 - Thursday October 3
