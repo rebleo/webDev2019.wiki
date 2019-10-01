@@ -15,6 +15,6 @@
 * [George](https://geosot99.github.io/) 📈
 * Zixin(Jessy)[🐔](https://jessywwang.github.io)
 * [Ashia](https://i.pinimg.com/originals/4e/92/4f/4e924f1721e9eba0166db519bacfa7e9.png)🦋
-* [Lily (Peixuan) 👾](https://pxyulily.github.io/class_cite/)
+* [Lily (Peixuan) 👾](https://LilYuuu.github.io/fall2019/WedDev)
 * Jack
 * [Nicolai](https://preview.redd.it/h05erp67miv21.gif?format=mp4&s=a1f6eb4cd4eb25be1919a8fa07653a86985ce02c)
