@@ -25,8 +25,9 @@
 ***
 ##### Class 10 - Thursday October 3
 * Discuss ImageNet Roulette Web Responses
+* Review: Wireframe, Sitemaps + Storyboards
 * CSS Grids
-
+* Image formats for the web
 
 
 ##### [Week05 Resources](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
