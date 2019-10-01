@@ -1,9 +1,10 @@
 ##### Class 09 - Tuesday October 1
-* Review: Prototyping vs. Publishing yr Site
 * Review: Using Git, Github + Github Pages to host your class site
-* Responsive Web Design
-* Media Queries
-* CSS Flexbox
+* Responsive Web Design, Media Queries + CSS Flexbox
+* Exercise:
+  * [Flexbox Froggy](https://flexboxfroggy.com/)
+  * [Grid Garden](https://cssgridgarden.com/)
+* [Intro to Midterm](https://github.com/rebleo/webDev2019/blob/master/mdtrm.md)
 
 ###### Assignment (post to wiki before 5pm Wednesday 10/2):
 0. Do [Week04 HW](https://github.com/rebleo/webDev2019/wiki/Week-04#assignment)
@@ -23,9 +24,7 @@
 ##### Class 10 - Thursday October 3
 * Discuss ImageNet Roulette Web Responses
 * CSS Grids
-* Exercise:
-  * [Flexbox Froggy](https://flexboxfroggy.com/)
-  * [Grid Garden](https://cssgridgarden.com/)
+
 
 
 ##### [Week05 Resources](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
