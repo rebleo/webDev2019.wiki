@@ -14,7 +14,7 @@
 
 ###### ImageNet Response sites:
 * [Gabriel] (https://gabrielhub.github.io/webdev2019/assignments/week4/)
-* [Ashley] (https://ashleydeo.github.io/Classes/WebDev/Week05/index.html)
+* (Ashley) [https://ashleydeo.github.io/Classes/WebDev/Week05/index.html]
 
 ***
 ##### Class 10 - Thursday October 3
