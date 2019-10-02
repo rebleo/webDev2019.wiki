@@ -22,7 +22,7 @@
 * [Brian] (https://briankangmh.github.io/Webpage/)
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/week04/index.html)
 * [Jack](https://jack-z0111.github.io/jack/week04.html)
-* Ashia[ImageNET](https://aw3313.github.io/week_05/index.html)
+* Ashia  [ImageNET](https://aw3313.github.io/week_05/index.html)
 
 ***
 ##### Class 10 - Thursday October 3
