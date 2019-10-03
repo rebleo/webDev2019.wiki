@@ -3,7 +3,7 @@
 * [Alexander](https://ab6240.github.io/WebDevFall2019/) 😈 
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/) 🤪
-* [Kyra-Lee](https://docs.google.com/presentation/d/1c6XVBLu4FAUV05d9d9HDyx9XuyLa8xYq5mmLuSxvlzM/edit?usp=sharing)  🌸 
+* [Kyra-Lee](https://kyra-lee8.github.io/)  🌸 
 * Brian 😎😎
 * [Gloria](https://gloriakim1.github.io) 🦋✨
 * [Nandita](https://nandita118.github.io) 👍  
