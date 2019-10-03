@@ -27,6 +27,7 @@
 * [Daniel](https://ninjadan56.github.io/week05/)
 * [Nicolai C](https://ncardinale.github.io/WebDev2019/)
 * [Peiyan](https://981015lpy.github.io/week5.html)
+* [Gloria](https://gloriakim1.github.io/week_04.html)
 
 ***
 ##### Class 10 - Thursday October 3
