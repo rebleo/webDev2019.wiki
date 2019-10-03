@@ -26,6 +26,7 @@
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week5/index.html)
 * [Daniel](https://ninjadan56.github.io/week05/)
 * [Nicolai C](https://ncardinale.github.io/WebDev2019/)
+* [Peiyan](https://981015lpy.github.io/week5.html)
 
 ***
 ##### Class 10 - Thursday October 3
