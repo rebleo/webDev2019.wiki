@@ -29,6 +29,7 @@
 * [Peiyan](https://981015lpy.github.io/week5.html)
 * [Gloria](https://gloriakim1.github.io/week_04.html)
 * [Nandita](https://nandita118.github.io/nandita118.github.io/hw4_webdev/index.html)
+* [Kyra-Lee](https://kyra-lee8.github.io/Week5/)
 
 ***
 ##### Class 10 - Thursday October 3
