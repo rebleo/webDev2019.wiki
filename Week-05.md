@@ -25,6 +25,7 @@
 * Ashia  [ImageNet Roulette Response / Float Web Page](https://aw3313.github.io/week_05/index.html)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week5/index.html)
 * [Daniel](https://ninjadan56.github.io/week05/)
+* [Nicolai C](https://ncardinale.github.io/WebDev2019/)
 
 ***
 ##### Class 10 - Thursday October 3
