@@ -7,7 +7,7 @@ Mid term Project Proposals:
 * 'Gabe', 
 * 'Ashley', 
 * 'Nandita', 
-v'Alex', 
+* 'Alex', 
 * 'Nicolai'
 ##### Class 12 - Thursday October 10
 Mid term Project Proposals
