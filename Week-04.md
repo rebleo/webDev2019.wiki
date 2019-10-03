@@ -38,7 +38,7 @@
 * [Alex](https://ab6240.github.io/WebDevFall2019/)
 * [Ashley](https://ashleydeo.github.io/)
 * [Raeva](https://raevas.github.io/)
-* [Jessy](https://jessywwang.github.io)
+* [Jessy](https://jessywwang.github.io/myWebsite/)
 * [Jack](https://jack-z0111.github.io/jack/)
 * [Peiyan](https://981015lpy.github.io)
 * [gina](https://gtl245.github.io)
