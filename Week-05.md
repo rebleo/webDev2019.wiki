@@ -6,7 +6,8 @@
   * [Grid Garden](https://cssgridgarden.com/)
 * [Intro to Midterm](https://github.com/rebleo/webDev2019/blob/master/mdtrm.md)
 
-##### [Week05 Resources](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
+##### Week05 Resources:
+* [Responsive CSS Links](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
 * [Web Dev Books Download](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 * [Code Repo](https://github.com/rebleo/webDev2019/tree/master/week05)
 * [Code in the browser](https://rebleo.github.io/nyu/week04/)
