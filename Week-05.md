@@ -24,6 +24,7 @@
 * [Jack](https://jack-z0111.github.io/jack/week04.html)
 * Ashia  [ImageNet Roulette Response / Float Web Page](https://aw3313.github.io/week_05/index.html)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week5/index.html)
+* [Daniel](https://ninjadan56.github.io/week05/)
 
 ***
 ##### Class 10 - Thursday October 3
