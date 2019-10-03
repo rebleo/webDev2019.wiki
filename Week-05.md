@@ -6,6 +6,10 @@
   * [Grid Garden](https://cssgridgarden.com/)
 * [Intro to Midterm](https://github.com/rebleo/webDev2019/blob/master/mdtrm.md)
 
+##### [Week05 Resources](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
+* [Web Dev Books Download](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
+* [Code Repo](https://github.com/rebleo/webDev2019/tree/master/week05)
+* [Code in the browser](https://rebleo.github.io/nyu/week04/)
 ###### Assignment (post to wiki before 5pm Wednesday 10/2):
 0. Do [Week04 HW](https://github.com/rebleo/webDev2019/wiki/Week-04#assignment)
 2. Write a response to the reading + yr experience with the Image Net website. 1 - 3 paragraphs.
@@ -39,5 +43,3 @@
 * Image formats for the web
 
 
-##### [Week05 Resources](https://github.com/rebleo/webDev2019/blob/master/week05/week05.md)
-* [Web Dev Books Download](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
