@@ -13,7 +13,7 @@
 4. Use your reading response + any images you saved from the ImageNet Roulette research as content for the above code exercise. Create a new webpage + add to your class website. Post a link to this week's ImageNet Roulette Response / Float Web Page [by your name below](https://github.com/rebleo/webDev2019/wiki/Week-05#imagenet-response-sites):
 
 ###### ImageNet Response sites:
-* [Gabriel] (https://gabrielhub.github.io/webdev2019/assignments/week4/)
+* [Gabriel](https://gabrielhub.github.io/webdev2019/assignments/week4/)
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week05/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/imageNet.html)
 * [gina](https://gtl245.github.io/Week%204/week4.html)
