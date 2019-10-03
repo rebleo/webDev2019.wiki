@@ -42,4 +42,6 @@
 * CSS Grids
 * Image formats for the web
 
+##### HW for next week
+* Prepare your midterm project proposal presentation - [Schedule Here](https://github.com/rebleo/webDev2019/wiki/Week-06)
 
