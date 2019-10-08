@@ -6,7 +6,7 @@ Mid term Project Proposals:
 * 'Ashia', 
 * 'Gabe', 
 * 'Ashley', 
-* 'Nandita', 
+* ['Nandita',](https://docs.google.com/presentation/d/1ZSXpgLv4W8wwOD42Tp-r9hrFFW5EaZ3DvfQFmgSceFg/edit?usp=sharing) 
 * 'Alex', 
 * 'Nicolai'
 ##### Class 12 - Thursday October 10
