@@ -1,4 +1,5 @@
 ##### Class 11 - Tuesday October 8
+Please post links to your midterm project proposals by your name below.
 Mid term Project Proposals:
 * 'Gina',
 *  'Jack', 
