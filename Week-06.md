@@ -3,7 +3,7 @@ Please post links to your midterm project proposals by your name below.
 Mid term Project Proposals:
 * 'Gina',
 *  'Jack', 
-* 'Jessy', 
+* ['Jessy'](https://drive.google.com/file/d/1c1c7Dh4xQ2mziMNWyoYYE4PUSHtUhEEd/view?usp=sharing)
 * 'Ashia', 
 * 'Gabe', 
 * 'Ashley', 
