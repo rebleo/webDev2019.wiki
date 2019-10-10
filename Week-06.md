@@ -13,7 +13,7 @@ Mid term Project Proposals:
 ##### Class 12 - Thursday October 10
 Mid term Project Proposals
 * 'Nicole', 
-* 'Raeva', 
+* ['Raeva',](https://raevas.github.io/Midterm_Presentation/Midterm_Presentation/assets/player/KeynoteDHTMLPlayer.html#0)
 * ['Lily',](https://docs.google.com/presentation/d/1aAF_9EiF6Y7HRq6Vy3XSRycQ2p_gcUmH-93vwhhpgGg/edit?usp=sharing)
 * 'George', 
 * ['Daniel',](https://docs.google.com/presentation/d/13Tf8VYl9SgDxyLsIdDVd_cPAcEFjKcZBce8uFkLhb-0/edit?usp=sharing)
