@@ -14,7 +14,7 @@ Mid term Project Proposals:
 Mid term Project Proposals
 * 'Nicole', 
 * 'Raeva', 
-* 'Lily',
+* ['Lily',](https://docs.google.com/presentation/d/1aAF_9EiF6Y7HRq6Vy3XSRycQ2p_gcUmH-93vwhhpgGg/edit?usp=sharing)
 * 'George', 
 * 'Daniel', 
 * 'Peiyan', 
