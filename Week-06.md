@@ -1,7 +1,7 @@
 ##### Class 11 - Tuesday October 8
 Please post links to your midterm project proposals by your name below.
 Mid term Project Proposals:
-* 'Gina',
+* ['Gina'](https://docs.google.com/presentation/d/1-zGOpgSVSFHj6LlLcR6z6M-wblwK0VweteW3EwoIscI/edit?usp=sharing)
 *  'Jack', 
 * ['Jessy'](https://drive.google.com/file/d/1c1c7Dh4xQ2mziMNWyoYYE4PUSHtUhEEd/view?usp=sharing)
 * 'Ashia', 
@@ -13,7 +13,7 @@ Mid term Project Proposals:
 ##### Class 12 - Thursday October 10
 Mid term Project Proposals
 * 'Nicole', 
-* ['Raeva',](https://raevas.github.io/Midterm_Presentation/Midterm_Presentation/assets/player/KeynoteDHTMLPlayer.html#0)
+* 'Raeva', 
 * ['Lily',](https://docs.google.com/presentation/d/1aAF_9EiF6Y7HRq6Vy3XSRycQ2p_gcUmH-93vwhhpgGg/edit?usp=sharing)
 * 'George', 
 * ['Daniel',](https://docs.google.com/presentation/d/13Tf8VYl9SgDxyLsIdDVd_cPAcEFjKcZBce8uFkLhb-0/edit?usp=sharing)
