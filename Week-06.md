@@ -21,4 +21,4 @@ Mid term Project Proposals
 * 'Zainab', 
 * 'Gloria', 
 * 'Brian', 
-* 'Kyra-Lee'
+* ['Kyra-Lee'](https://docs.google.com/presentation/d/1gHptLZMkqAw-RIg5FUFX-rCfMUpWkgCKuxC9m7QOM6s/edit?usp=sharing)
