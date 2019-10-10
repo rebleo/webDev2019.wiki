@@ -16,7 +16,7 @@ Mid term Project Proposals
 * 'Raeva', 
 * ['Lily',](https://docs.google.com/presentation/d/1aAF_9EiF6Y7HRq6Vy3XSRycQ2p_gcUmH-93vwhhpgGg/edit?usp=sharing)
 * 'George', 
-* 'Daniel', 
+* ['Daniel',](https://docs.google.com/presentation/d/13Tf8VYl9SgDxyLsIdDVd_cPAcEFjKcZBce8uFkLhb-0/edit?usp=sharing)
 * 'Peiyan', 
 * 'Zainab', 
 * 'Gloria', 
