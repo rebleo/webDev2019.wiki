@@ -15,7 +15,7 @@ Mid term Project Proposals
 * 'Nicole', 
 * 'Raeva', 
 * ['Lily',](https://docs.google.com/presentation/d/1aAF_9EiF6Y7HRq6Vy3XSRycQ2p_gcUmH-93vwhhpgGg/edit?usp=sharing)
-* 'George', 
+* '[George](https://geosot99.github.io/6/)', 
 * ['Daniel',](https://docs.google.com/presentation/d/13Tf8VYl9SgDxyLsIdDVd_cPAcEFjKcZBce8uFkLhb-0/edit?usp=sharing)
 * ['Peiyan',](https://drive.google.com/file/d/1P_TC4kMkF2nIP-KXMUU1ZL8yJNUrqKS5/view?usp=sharing) 
 * 'Zainab', 
