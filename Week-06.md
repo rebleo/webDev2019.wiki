@@ -2,7 +2,7 @@
 Please post links to your midterm project proposals by your name below.
 Mid term Project Proposals:
 * ['Gina'](https://docs.google.com/presentation/d/1-zGOpgSVSFHj6LlLcR6z6M-wblwK0VweteW3EwoIscI/edit?usp=sharing)
-*  'Jack', 
+* ['Jack'](https://docs.google.com/presentation/d/1wvIZ0Y2RuInRcC9v-sCRTWGmhN_-KlVdJZeki5yHbao/edit?usp=sharing)
 * ['Jessy'](https://drive.google.com/file/d/1c1c7Dh4xQ2mziMNWyoYYE4PUSHtUhEEd/view?usp=sharing)
 * 'Ashia', 
 * 'Gabe', 
