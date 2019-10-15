@@ -16,5 +16,5 @@
 * Zixin(Jessy)[🐔](https://jessywwang.github.io/myWebsite/)
 * [Ashia](https://i.pinimg.com/originals/4e/92/4f/4e924f1721e9eba0166db519bacfa7e9.png)🦋 [Main Web Page](http://aw3313.github.io)
 * [Lily (Peixuan) 👾](https://LilYuuu.github.io/fall2019/WebDev)
-* Jack
+* [Jack](https://jack-z0111.github.io/jack/)
 * [Nicolai](https://ncardinale.github.io/WebDev2019/)
