@@ -7,5 +7,5 @@
 
 ##### Resources
 * [CSS Animation Links](https://github.com/rebleo/webDev2019/blob/master/week06/week06.md)
-
+* [Class Notes](https://github.com/rebleo/webDev2019/blob/master/week06/week06.pdf)
 
