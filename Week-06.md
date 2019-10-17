@@ -20,5 +20,5 @@ Mid term Project Proposals
 * ['Peiyan',](https://drive.google.com/file/d/1P_TC4kMkF2nIP-KXMUU1ZL8yJNUrqKS5/view?usp=sharing) 
 * 'Zainab', 
 * 'Gloria', 
-* 'Brian', 
+* ['Brian',] (https://pasteapp.com/p/bZW1BPiSF4t/s/lBJ7xpwhUx4?view=nLxYaWncobh)
 * ['Kyra-Lee'](https://docs.google.com/presentation/d/1gHptLZMkqAw-RIg5FUFX-rCfMUpWkgCKuxC9m7QOM6s/edit?usp=sharing)
