@@ -2,6 +2,7 @@
 
 ##### Class 13 - Thursday October 17
 * CSS Animation
+* Midterm Code Studio
 
 ***
-###### Resources
+
