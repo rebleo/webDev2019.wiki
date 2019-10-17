@@ -12,7 +12,7 @@ Mid term Project Proposals:
 * 'Nicolai'
 ##### Class 12 - Thursday October 10
 Mid term Project Proposals
-* 'Nicole', 
+* ['Nicole',](https://docs.google.com/presentation/d/1yyF9_Op5irk8DQun08vi3PmXzzAhUpiPN2MuLkWs25A/edit?usp=sharing)
 * 'Raeva', 
 * ['Lily',](https://docs.google.com/presentation/d/1aAF_9EiF6Y7HRq6Vy3XSRycQ2p_gcUmH-93vwhhpgGg/edit?usp=sharing)
 * '[George](https://geosot99.github.io/6/)', 
