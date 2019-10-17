@@ -2,7 +2,10 @@
 
 ##### Class 13 - Thursday October 17
 * CSS Animation
+* Automate User Testing Days
 * Midterm Code Studio
 
-***
+##### Resources
+* [CSS Animation Links](https://github.com/rebleo/webDev2019/blob/master/week06/week06.md)
+
 
