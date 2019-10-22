@@ -3,9 +3,7 @@
 ##### Class 14 - Tuesday October 22 
 Midterm Project User Testing
 * George
-* Zainub
 * Brian
-* Nicolai
 * Nicole
 * Jessy
 * Raeva
@@ -13,11 +11,16 @@ Midterm Project User Testing
 * Jack
 
 ##### Class 15 - Thursday  October 24 
-Midterm Project User Testing
+Midterm Project User Testing - 2 Groups of 6
+2 testers per rotation
+12:30 - 1:25
+* Nicolai
+* Zainub
 * Nandita
 * Gloria
 * Kyra Lee
 * Lily
+1:25 - 2:20
 * Ashley
 * Daniel
 * Gabe
