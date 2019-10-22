@@ -1,5 +1,6 @@
+##### User Testing
+###### You should take copious notes, screen shots + documentation of viewers interacting with your work. After you user test your HW is to write a "blog post" - about feedback you received and how it will change the course of your project. The post should include about two or so images to illustrate your points. Add a link to your response web page by yr name below before the end of the weekend.
 ##### Class 14 - Tuesday October 22 
-* You should take copious notes, screen shots + documentation of viewers interacting with your work. After you user test your HW is to write a "blog post" - about feedback you received and how it will change the course of your project. The post should include about two or so images to illustrate your points. Add a link to your response web page by yr name below before the end of the weekend.
 Midterm Project User Testing
 * George
 * Zainub
