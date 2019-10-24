@@ -19,6 +19,7 @@
 * Gloria
 * Kyra Lee
 * Lily
+***
 1:25 - 2:20
 * Ashley
 * Daniel
