@@ -14,14 +14,14 @@
 ###### User Testing - 2 Groups of 6 // 2 testers per rotation
 12:30 - 1:25
 * Nicolai
-* Zainub
 * Kyra Lee
 * Lily
 * Alex
 * Ashia
+* Ashley
 ***
 1:25 - 2:20
-* Ashley
+* Zainub
 * Daniel
 * Gabe
 * Gina
