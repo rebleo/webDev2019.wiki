@@ -1,5 +1,5 @@
 ##### Class Participants
-* Rebecca 😶🌲😶- [My Web Development Class Website](http://rebleo.github.io)
+* Rebecca 😶🌲😶- [My (example) Web Development Class Website](http://rebleo.github.io)
 * [Alexander](https://ab6240.github.io/WebDevFall2019/) 😈 
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/) 🤪
