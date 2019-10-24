@@ -1,5 +1,6 @@
 ##### Class 16 - Tuesday October 29
 * Intro to JavaScript
+* Programming in the Browser w/ Native JavaScript
 
 ###### Assignment:
 * Read:
@@ -10,8 +11,9 @@
 ***
 ##### Class 17 - Thursday October 31
 * Discuss Readings
-* Programming in the Browser w/ Native JavaScript
+* MORE Programming in the Browser w/ Native JavaScript
 
+###### Assignment:
 * Read:
   * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
   * [Eloquent JS - DOM](http://eloquentjavascript.net/14_dom.html)
