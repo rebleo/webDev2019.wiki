@@ -15,15 +15,15 @@
 12:30 - 1:25
 * Nicolai
 * Zainub
-* Nandita
-* Gloria
 * Kyra Lee
 * Lily
+* Alex
+* Ashia
 ***
 1:25 - 2:20
 * Ashley
 * Daniel
 * Gabe
 * Gina
-* Alex
-* Ashia
+* Nandita
+* Gloria
