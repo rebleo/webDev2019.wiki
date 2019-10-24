@@ -1,5 +1,5 @@
 ##### Midterm Project User Testing
-###### The web is an interactive medium so we can learn a lot from the people who use our sites. You should take copious notes, screen shots + documentation of viewers interacting with your work. After you user test your HW is to write a "blog post" - about specific feedback you received, ideas it inspires and how it will change the course of your project. The post should include about two or more images to illustrate your points + progress. Add a link to your response web page by yr name below before 8pm on Sunday night. And post a link to your final projects next to it by ... oops. 
+###### The web is an interactive medium so we can learn a lot from the people who use our sites. You should take copious notes, screen shots + documentation of viewers interacting with your work. After you user test your HW is to write a "blog post" - about specific feedback you received, ideas it inspires and how it will change the course of your project. The post should include about two or more images to illustrate your points + progress. Add a link to your response web page by yr name below before 8pm on Sunday night. And post a link to your final projects next to it by ...
 ##### Class 14 - Tuesday October 22 
 ###### User Testing
 * [George](https://geosot99.github.io/7/test.html)
