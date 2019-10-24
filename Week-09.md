@@ -14,3 +14,4 @@
 
 * Read:
   * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+  * [Eloquent JS - DOM](http://eloquentjavascript.net/14_dom.html)
