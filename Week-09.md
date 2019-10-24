@@ -1,6 +1,6 @@
 ##### Class 16 - Tuesday October 29
 * Intro to JavaScript
-* Programming in the Browser w/ Native JavaScript
+* Using local HTTP server to prototype for mobile
 
 ###### Assignment:
 * Read:
@@ -10,7 +10,7 @@
 
 ***
 ##### Class 17 - Thursday October 31
-* MORE Programming in the Browser w/ Native JavaScript
+* Programming in the Browser w/ Native JavaScript
 
 ###### Assignment:
 * Read:
