@@ -24,6 +24,6 @@
 * Zainub
 * Daniel
 * Gabe
-* Gina
+* [Gina](https://gtl245.github.io/MidtermDraft/index.html)
 * Nandita
 * Gloria
