@@ -5,7 +5,7 @@
 * [George](https://geosot99.github.io/7/test.html)
 * Brian
 * Nicole
-* Jessy
+* [Jessy](https://jessywwang.github.io/myWebsite/HW/week8/index.html)+[final project](https://jessywwang.github.io/myWebsite/HW/MID/index.html)
 * Raeva
 * Peiyan
 * Jack
