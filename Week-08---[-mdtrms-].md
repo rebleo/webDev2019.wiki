@@ -15,7 +15,7 @@
 12:30 - 1:25
 * Nicolai
 * Kyra Lee
-* Lily
+* [Lily](https://lilyuuu.github.io/fall2019/WebDev/midtermDocumentation/)
 * Alex
 * Ashia
 * Ashley
