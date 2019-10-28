@@ -18,7 +18,7 @@
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/midtermDocumentation/)
 * Alex
 * Ashia
-* Ashley
+* Ashley: [User Test](https://ashleydeo.github.io/Classes/WebDev/Week08/week08.html) + [Final](https://ashleydeo.github.io/)
 ***
 1:25 - 2:20
 * Zainub
