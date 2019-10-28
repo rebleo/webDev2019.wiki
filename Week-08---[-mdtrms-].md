@@ -8,7 +8,7 @@
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week8/index.html)+[final project](https://jessywwang.github.io/myWebsite/HW/MID/index.html)
 * Raeva
 * Peiyan
-* Jack
+* [Jack](https://jack-z0111.github.io/webdev_midterm/)
 
 ##### Class 15 - Thursday  October 24 
 ###### User Testing - 2 Groups of 6 // 2 testers per rotation
