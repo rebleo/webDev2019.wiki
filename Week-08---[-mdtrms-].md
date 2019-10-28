@@ -6,7 +6,7 @@
 * Brian
 * Nicole
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week8/index.html)+[final project](https://jessywwang.github.io/myWebsite/HW/MID/index.html)
-* Raeva
+* [Raeva](https://raevas.github.io/Midterm_Blog/)
 * Peiyan
 * [Jack](https://jack-z0111.github.io/webdev_midterm/)
 
