@@ -2,7 +2,7 @@
 ###### The web is an interactive medium so we can learn a lot from the people who use our sites. You should take copious notes, screen shots + documentation of viewers interacting with your work. After you user test your HW is to write a "blog post" - about specific feedback you received, ideas it inspires and how it will change the course of your project. The post should include about two or more images to illustrate your points + progress. Add a link to your response web page by yr name below before 8pm on Sunday night. And post a link to your final projects next to it by Wednesday the 30th at 11:59pm.
 ##### Class 14 - Tuesday October 22 
 ###### User Testing
-* [George](https://geosot99.github.io/7/test.html)
+* [George](https://geosot99.github.io/7/test.html) + ([final](https://geosot99.github.io/8))
 * Brian
 * [Nicole](https://nicoleish.github.io/webdev2019/10:29%20Blogpost/)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week8/index.html)+[final project](https://jessywwang.github.io/myWebsite/HW/MID/index.html)
