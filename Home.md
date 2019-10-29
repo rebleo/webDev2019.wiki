@@ -4,7 +4,7 @@
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/) 🤪
 * [Kyra-Lee](https://kyra-lee8.github.io/)  🌸 
-* [Brian] (https://briankangmh.github.io/Webdesign-Site/)😎😎
+* [Brian]😎😎(https://briankangmh.github.io/Webdesign-Site/)
 * [Gloria](https://gloriakim1.github.io) 🦋✨
 * [Nandita](https://nandita118.github.io) 👍  
 * Daniel - [My website](http://ninjadan56.github.io)
