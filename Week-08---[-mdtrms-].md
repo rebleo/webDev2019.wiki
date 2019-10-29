@@ -15,7 +15,7 @@
 12:30 - 1:25
 * Nicolai
 * Kyra Lee
-* Lily: [User Test Documentation](https://lilyuuu.github.io/fall2019/WebDev/midtermDocumentation/index.html) + [Project](https://lilyuuu.github.io/fall2019/WebDev/midterm/index.html)
+* Lily: [Documentation](https://lilyuuu.github.io/fall2019/WebDev/midtermDocumentation/index.html) + [Project](https://lilyuuu.github.io/fall2019/WebDev/midterm/index.html)
 * Alex
 * Ashia
 * Ashley: [User Test](https://ashleydeo.github.io/Classes/WebDev/Week08/week08.html) + [Final](https://ashleydeo.github.io/)
