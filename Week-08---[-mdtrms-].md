@@ -4,7 +4,7 @@
 ###### User Testing
 * [George](https://geosot99.github.io/7/test.html)
 * Brian
-* Nicole
+* [Nicole](https://nicoleish.github.io/webdev2019/10:29%20Blogpost/)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week8/index.html)+[final project](https://jessywwang.github.io/myWebsite/HW/MID/index.html)
 * [Raeva](https://raevas.github.io/Midterm_Blog/)
 * Peiyan
