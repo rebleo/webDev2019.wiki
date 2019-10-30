@@ -1,6 +1,7 @@
 ##### Class 16 - Tuesday October 29
+* Watch + Discuss [AOC + Zuckerberg](https://www.c-span.org/video/?c4824531/representative-ocasio-cortez-questions-mark-zuckerberg-facebook-fact-checking-policy)
 * Intro to JavaScript
-* Using local HTTP server to prototype for mobile
+
 
 ###### Assignment:
 * Read:
@@ -12,6 +13,7 @@
 
 ***
 ##### Class 17 - Thursday October 31
+* Using local HTTP server to prototype for mobile
 * Programming in the Browser w/ Native JavaScript
 
 ###### Assignment:
