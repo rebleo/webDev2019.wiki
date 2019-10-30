@@ -6,7 +6,7 @@
 * Brian
 * [Nicole](https://nicoleish.github.io/webdev2019/10:29%20Blogpost/)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week8/index.html)+[final project](https://jessywwang.github.io/myWebsite/HW/MID/index.html)
-* [Raeva](https://raevas.github.io/Midterm_Blog/)
+* [Raeva](https://raevas.github.io/Midterm_Blog/)+[Midterm Site](https://raevas.github.io/Midterm_Site/)
 * Peiyan + [Final](https://981015lpy.github.io/homePage.html)
 * [Jack](https://jack-z0111.github.io/webdev_midterm/) + [final](https://jack-z0111.github.io/webdev_midfinal/)
 
