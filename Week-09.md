@@ -2,6 +2,10 @@
 * Watch + Discuss [AOC + Zuckerberg](https://www.c-span.org/video/?c4824531/representative-ocasio-cortez-questions-mark-zuckerberg-facebook-fact-checking-policy)
 * Intro to JavaScript
 
+###### Resources:
+* [Class Notes](https://github.com/rebleo/webDev2019/blob/master/week09/week09Slides.pdf)
+* [Class Code](https://github.com/rebleo/webDev2019/tree/master/week09/code)
+* [Week 09 JS Links](https://github.com/rebleo/webDev2019/blob/master/week09/week09.md)
 
 ###### Assignment:
 * Read:
