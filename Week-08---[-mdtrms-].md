@@ -25,5 +25,5 @@
 * [Daniel](https://ninjadan56.github.io/week08/) + [Full Site](https://ninjadan56.github.io/midterm/)
 * [Gabe](https://gabrielhub.github.io/webdev2019/assignments/week8/) + [Final](https://gabrielhub.github.io/webdev2019/portfolio/)
 * [Gina](https://gtl245.github.io/MidtermDraft/index.html)
-* Nandita
+* Nandita: [user-testing](https://nandita118.github.io/nandita118.github.io/self_portrait_webdev_midterm_user_testing/index.html) + [final](https://nandita118.github.io/nandita118.github.io/kohli_nandita_midterm_final/index.html)
 * Gloria
