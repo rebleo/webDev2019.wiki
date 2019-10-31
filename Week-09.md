@@ -9,7 +9,7 @@
   * [What is Web 2.0 - pdf version](http://oldobjectsnewideas.com/_reading/theSocialMediaReader.pdf)
   * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O’Reilly and John Battelle, 2009
    * [Web Squared - pdf of The Social Media Reader, chapter 4](http://oldobjectsnewideas.com/_reading/webSquared_2009.pdf)
-* Write a response to the readings in a new webpage using 1 CSS property you've never experimented with before. 
+* Write a response to the readings in a new webpage using 1 CSS property you've never experimented with before. And create your own button, js file with a querySelector or getElementByID, [1 mouse + 1 key event](https://developer.mozilla.org/en-US/docs/Web/Events) + [2 different functions with their callback](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function). 
 
 ***
 ##### Class 17 - Thursday October 31
