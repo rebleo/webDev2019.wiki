@@ -17,7 +17,6 @@
 
 ***
 ##### Class 17 - Thursday October 31
-* Using local HTTP server to prototype for mobile
 * Programming in the Browser w/ Native JavaScript
 
 ###### Assignment:
