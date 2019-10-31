@@ -22,7 +22,7 @@
 ***
 1:25 - 2:20
 * Zainub
-* [Daniel](https://ninjadan56.github.io/week08/)
+* [Daniel](https://ninjadan56.github.io/week08/) + [Full Site](https://ninjadan56.github.io/midterm/)
 * [Gabe](https://gabrielhub.github.io/webdev2019/assignments/week8/) + [Final](https://gabrielhub.github.io/webdev2019/portfolio/)
 * [Gina](https://gtl245.github.io/MidtermDraft/index.html)
 * Nandita
