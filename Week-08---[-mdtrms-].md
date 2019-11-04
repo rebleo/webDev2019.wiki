@@ -26,4 +26,4 @@
 * [Gabe](https://gabrielhub.github.io/webdev2019/assignments/week8/) + [Final](https://gabrielhub.github.io/webdev2019/portfolio/)
 * [Gina](https://gtl245.github.io/MidtermDraft/index.html)
 * Nandita: [user-testing](https://nandita118.github.io/nandita118.github.io/self_portrait_webdev_midterm_user_testing/index.html) + [final](https://nandita118.github.io/nandita118.github.io/kohli_nandita_midterm_final/index.html)
-* Gloria [Proposal Presentation](https://docs.google.com/presentation/d/1Q6uSJQZFfWu4okHMQ6n8xyE5h8f1TPsZ_Dz0_qn3TDU/edit#slide=id.p) + [user testing]() + [midterm site](https://gloriakim1.github.io/midterm/index.html)
+* Gloria [Proposal Presentation](https://docs.google.com/presentation/d/1Q6uSJQZFfWu4okHMQ6n8xyE5h8f1TPsZ_Dz0_qn3TDU/edit#slide=id.p) + [User Testing Feedback]() + [Midterm Site](https://gloriakim1.github.io/midterm/index.html)
