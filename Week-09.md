@@ -28,5 +28,4 @@
 * [George](https://geosot99.github.io/9/)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week9/)
 *[Gabriel](https://gabrielhub.github.io/webdev2019/assignments/week9/)
-
 *[gina](https://gtl245.github.io/Week9/week9.html)
