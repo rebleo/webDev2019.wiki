@@ -1,6 +1,8 @@
 ##### Class 18 - Tuesday November 5
-Intro to Using JS Libraries - p5.js
-  * p5.js
+* Discuss Web 2.0 + look at intro JS code
+* The Canvas Element + JS
+* Intro to Using JS Libraries - p5.js
+
   
 
 ###### Resources:
