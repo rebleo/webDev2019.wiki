@@ -1,7 +1,7 @@
 ##### Class 25 - Tuesday December 3
-* User Testing 
+* User Testing + Final Project Studio 
 ##### Class 26 - Thursday December 5
-* User Testing 
+* User Testing + Final Project Studio
 
 ***
 
