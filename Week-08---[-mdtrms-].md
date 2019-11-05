@@ -13,7 +13,7 @@
 ##### Class 15 - Thursday  October 24 
 ###### User Testing - 2 Groups of 6 // 2 testers per rotation
 12:30 - 1:25
-* Nicolai: (https://ncardinale.github.io/WebDev2019/)
+* [Nicolai](https://ncardinale.github.io/WebDev2019/)
 * Kyra Lee
 * Lily: [Documentation](https://lilyuuu.github.io/fall2019/WebDev/midtermDocumentation/index.html) + [Project](https://lilyuuu.github.io/fall2019/WebDev/midterm/index.html)
 * [Alex](https://ab6240.github.io/WebDevFall2019/)
