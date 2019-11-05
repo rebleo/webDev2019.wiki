@@ -9,7 +9,8 @@
 ###### Resources:
 * [Week 10 - JS links](https://github.com/rebleo/webDev2019/blob/master/week10/week10.md)
 ###### Assignment:
-* p5.js pair programming cont'd - With your partner create a p5 script + getting it running in the browser. Upload to your site + post a link below
+For Thursday!
+* p5.js pair programming cont'd - With your partner create a p5 script + getting it running in the browser. Upload to your site + post a link below. We'll look at them on thursday.
 ##### student work:
 * rebecca + me - [my great p5 webpage]()
 ***
