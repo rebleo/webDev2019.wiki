@@ -19,6 +19,7 @@ For Thursday!
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week10/index.html)
 * [George](https://geosot99.github.io/10/) and Nicole
 * [Jack + Peiyan](https://jack-z0111.github.io/week10/)
+* [Gloria + Nandita](https://gloriakim1.github.io/week_10/index.html)
 ***
 ##### Class 19 - Thursday November 7 
 More on JS Libraries:
