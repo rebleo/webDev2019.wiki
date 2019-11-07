@@ -1,5 +1,6 @@
 ##### Class 20 - Tuesday November 12
 * Using local HTTP server to prototype for mobile
+* Reasons to learn Node.js
 * Intro to final
 
 ###### Assignment:
