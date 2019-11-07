@@ -16,6 +16,7 @@ For Thursday!
 * [gina + Raeva](https://gtl245.github.io/Week10/index.html)
 * [Lily + Kyra-Lee](https://LilYuuu.github.io/fall2019/WebDev/week10/index.html)
 * [Daniel](https://ninjadan56.github.io/week10/) + Ashley
+* [Jessy](https://jessywwang.github.io/myWebsite/HW/week10/index.html)
 ***
 ##### Class 19 - Thursday November 7 
 More on JS Libraries:
