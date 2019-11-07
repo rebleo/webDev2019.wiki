@@ -22,5 +22,7 @@ For Thursday!
 * [Gloria + Nandita](https://gloriakim1.github.io/week_10/index.html)
 ***
 ##### Class 19 - Thursday November 7 
-* Js Objects
+* Discuss HW
+* Objects in js
+* JavaScript Object Notation
 * More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap](https://getbootstrap.com/)
