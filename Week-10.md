@@ -23,4 +23,4 @@ For Thursday!
 ***
 ##### Class 19 - Thursday November 7 
 * Js Objects
-* More on JS Libraries: JQUery + Bootstrap
+* More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap]((https://getbootstrap.com/)
