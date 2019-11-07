@@ -18,6 +18,7 @@ For Thursday!
 * [Daniel](https://ninjadan56.github.io/week10/) + [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week10/index.html)
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week10/index.html)
 * [George](https://geosot99.github.io/10/) and Nicole
+* [Jack + Peiyan](https://jack-z0111.github.io/week10/)
 ***
 ##### Class 19 - Thursday November 7 
 More on JS Libraries:
