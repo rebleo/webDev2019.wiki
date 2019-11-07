@@ -5,12 +5,11 @@
 * Intro to Using JS Libraries - p5.js
 * Code studio - p5.js in the browser
 
-  
+ 
 ###### Resources:
 * [Week 10 - JS links](https://github.com/rebleo/webDev2019/blob/master/week10/week10.md)
-###### Assignment:
-For Thursday -
-* p5.js pair programming cont'd - With your partner create a p5 script + getting it running in the browser. Upload to your site + post a link below. We'll look at them on thursday.
+###### Assignment 4 Thursday:
+p5.js pair programming cont'd - With your partner create a p5 script + getting it running in the browser. Upload to your site + post a link below. We'll look at them on thursday.
 ##### student work:
 * rebecca + me - [my great p5 webpage](https://github.com/rebleo/webDev2019/blob/master/week10/code/sketch.js)
 * [gina + Raeva](https://gtl245.github.io/Week10/index.html)
@@ -27,8 +26,7 @@ For Thursday -
 * JavaScript Object Notation
 * More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap](https://getbootstrap.com/)
 
-###### Assignment:
-For Monday -
-* Using either JQuery or create a website. Read through the documentation and get some code running. If using JQuery use at least four different JQ functions or calls working in some interaction. If using Bootstrap create a home page with functional navbar,  yr own styling + 1 functioning modal. 
+###### Assignment 4 Monday:
+Using either JQuery or create a website. Read through the documentation and get some code running. If using JQuery use at least four different JQ functions or calls working in some interaction. If using Bootstrap create a home page with functional navbar,  yr own styling + 1 functioning modal. 
 * [JQuery](https://api.jquery.com/category/ajax/global-ajax-event-handlers/) Documentation
 * [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/) Documentation
