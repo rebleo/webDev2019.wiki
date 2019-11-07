@@ -22,6 +22,5 @@ For Thursday!
 * [Gloria + Nandita](https://gloriakim1.github.io/week_10/index.html)
 ***
 ##### Class 19 - Thursday November 7 
-More on JS Libraries:
-  * JQUery
-  * Bootstrap
+* Js Objects
+* More on JS Libraries: JQUery + Bootstrap
