@@ -27,6 +27,7 @@ p5.js pair programming cont'd - With your partner create a p5 script + getting i
 * More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap](https://getbootstrap.com/)
 
 ###### Assignment 4 Monday:
-Using either JQuery or create a website. Read through the documentation and get some code running. If using JQuery use at least four different JQ functions or calls working in some interaction. If using Bootstrap create a home page with functional navbar,  yr own styling + 1 functioning modal. 
+Using either JQuery or create a website. Read through the documentation and get some code running. If using JQuery use at least four different JQ functions or calls working in some interaction. If using Bootstrap create a home page with functional navbar,  yr own styling + 1 functioning modal. Post a link below.
 * [JQuery](https://api.jquery.com/category/ajax/global-ajax-event-handlers/) Documentation
 * [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/) Documentation
+###### JQ + BS Sites:
