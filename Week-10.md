@@ -15,6 +15,7 @@ For Thursday!
 * rebecca + me - [my great p5 webpage](https://github.com/rebleo/webDev2019/blob/master/week10/code/sketch.js)
 * [gina + Raeva](https://gtl245.github.io/Week10/index.html)
 * [Lily + Kyra-Lee](https://LilYuuu.github.io/fall2019/WebDev/week10/index.html)
+* [Daniel]() + Ashley
 ***
 ##### Class 19 - Thursday November 7 
 More on JS Libraries:
