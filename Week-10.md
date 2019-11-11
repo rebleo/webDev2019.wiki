@@ -33,4 +33,4 @@ Using either JQuery or create a website. Read through the documentation and get 
 ###### JQ + BS Sites:
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week10.1/index.html)
 * [Jack](https://jack-z0111.github.io/bootstrap_test/)
-*[gina](https://gtl245.github.io/Week11/index.html)
+* [gina](https://gtl245.github.io/Week11/index.html)
