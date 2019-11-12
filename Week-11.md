@@ -14,3 +14,6 @@
 ##### Class 21 - Thursday November 14
 * Look at Madlib homework
 * Working With Data
+
+
+* [Gabriel](https://gabrielhub.github.io/webdev2019/assignments/week11/madlib/)
