@@ -6,9 +6,11 @@
 * MadLib in class exercise
 
 
-
+###### [Bootstrap, Jquery, Yr Data + other Week 11 links](https://github.com/rebleo/webDev2019/blob/master/week11/week11.md)
 ###### Assignment:
 * Read - [FB Data - What to Look for +  How to Find It](https://www.wired.com/story/download-facebook-data-how-to-read/) - Louise Matsakis, March 2018
+* For thursday - Using the sample JQuery Code, create a madlib with three user inputs that generates + appears somewhere in the DOM. Finish + upload a link to your madlib jquery page. 
 ***
 ##### Class 21 - Thursday November 14
+* Look at Madlib homework
 * Working With Data
