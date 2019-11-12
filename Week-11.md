@@ -3,7 +3,7 @@
 * Discuss HW 
 * Review: Getting started with JQuery + Bootstrap
 * Using local HTTP server to prototype for mobile
-* Fun with Data
+* Working With Data
 
 
 ###### Assignment:
