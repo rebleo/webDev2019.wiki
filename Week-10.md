@@ -38,3 +38,4 @@ Using either JQuery or create a website. Read through the documentation and get 
 * [Raeva](https://raevas.github.io/Week11_Site/)
 * [Daniel](https://ninjadan56.github.io/week11/)
 * [Peiyan](https://981015lpy.github.io/week10.html)
+* [Nandita](https://nandita118.github.io/nandita118.github.io/week_10_jquery_logo/index.html)
