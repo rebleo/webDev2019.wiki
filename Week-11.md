@@ -1,8 +1,9 @@
 ##### Class 20 - Tuesday November 12
 * Intro to final
 * Discuss HW 
-* Review: Getting started with JQuery + Bootstrap
 * Using local HTTP server to prototype for mobile
+* Review: Getting started with JQuery + Bootstrap
+* MadLib in class exercise
 
 
 
