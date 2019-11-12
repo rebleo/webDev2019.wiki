@@ -1,5 +1,6 @@
 ##### Class 20 - Tuesday November 12
 * Discuss HW 
+* Review: Getting started with JQuery + Bootstrap
 * Using local HTTP server to prototype for mobile
 * Fun with Data
 * Intro to final
