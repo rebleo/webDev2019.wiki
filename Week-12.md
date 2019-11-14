@@ -1,5 +1,4 @@
 ##### Class 22 - Tuesday November 19
-* Look at Example Final Projects
 * Review: Good Web Design
 * Intro to Node
 
