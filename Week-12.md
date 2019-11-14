@@ -8,3 +8,6 @@
 
 ###### Assignment:
 * Work on final your final project.
+
+###### Interactive Self Portrait II:
+* Rebecca
