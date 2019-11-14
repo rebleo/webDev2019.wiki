@@ -13,6 +13,7 @@
 ***
 ##### Class 21 - Thursday November 14
 * Look at Madlib homework
+* Looking at Our Data
 * Working With Data
 
 ##### Madlib HW
