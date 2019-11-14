@@ -15,6 +15,7 @@
 * Look at Madlib homework
 * Looking at Our Data
 * Working With Data
+* Look at Example Final Projects
 
 ##### Madlib HW
 * [Gabriel](https://gabrielhub.github.io/webdev2019/assignments/week11/madlib/)
