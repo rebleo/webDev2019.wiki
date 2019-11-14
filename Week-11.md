@@ -12,10 +12,11 @@
 * For thursday - Using the [example JQuery Code](https://github.com/rebleo/webDev2019/tree/master/week11/code) + yr own bootstrap, css, etc code, create a madlib with three user inputs that generates + appears somewhere in the DOM. Finish + upload a link to your madlib jquery page. 
 ***
 ##### Class 21 - Thursday November 14
+* Look at Example Final Projects
 * Look at Mad Lib homework
 * Looking at Our Data
 * Working With Data
-* Look at Example Final Projects
+
 
 ##### Madlib HW
 * [Gabriel](https://gabrielhub.github.io/webdev2019/assignments/week11/madlib/)
