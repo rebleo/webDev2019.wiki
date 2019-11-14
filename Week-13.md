@@ -1,6 +1,7 @@
 ##### Class 24 - Tuesday November 26
-3 Slide - 3 Minute Final Project Proposals
+3 Slide - 3 Minute Final Project Proposal Presentations
 
 ###### Assignment:
-***
+Get to work on final your final project. Create a prototype. User testing is nxt week!
+
 ##### Thursday November 28 - No Class Thxgiving
