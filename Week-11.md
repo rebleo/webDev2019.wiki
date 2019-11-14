@@ -10,7 +10,7 @@
 ###### Assignment:
 * Read - [FB Data - What to Look for +  How to Find It](https://www.wired.com/story/download-facebook-data-how-to-read/) - Louise Matsakis, March 2018
 * For thursday - Using the [example JQuery Code](https://github.com/rebleo/webDev2019/tree/master/week11/code) + yr own bootstrap, css, etc code, create a madlib with three user inputs that generates + appears somewhere in the DOM. Finish + upload a link to your madlib jquery page. 
-* For Next Thursday: Go back + look at your initial self-portrait. Make a new one using HTML, (responsive) CSS + JavaScript. Post a link to it [here]().
+* For Next Thursday: Go back + look at your initial self-portrait. Make a new one using HTML, (responsive) CSS + JavaScript. Post a link to it [here](https://github.com/rebleo/webDev2019/wiki/Week-12#interactive-self-portrait-ii).
 ***
 ##### Class 21 - Thursday November 14
 * Look at Example Final Projects
