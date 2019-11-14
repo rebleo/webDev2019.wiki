@@ -1,5 +1,5 @@
 ##### Class 20 - Tuesday November 12
-* Intro to final
+* [Intro to final](https://github.com/rebleo/webDev2019/blob/master/week11/final.pdf)
 * Discuss HW 
 * Using local HTTP server to prototype for mobile
 * Review: Getting started with JQuery + Bootstrap
