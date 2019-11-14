@@ -5,4 +5,4 @@
 
 ##### Class 23 - Thursday November 21
 * Intro to Web Apps
-* Mobile Functions, maybe?
+* Mobile maybe?
