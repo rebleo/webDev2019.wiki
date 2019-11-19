@@ -1,8 +1,9 @@
 ##### Class 22 - Tuesday November 19
 * Making slides in the browser
 * Review: Good Web Design
-* Geolocation
-
+* Getting User Data
+  * Geolocation
+  * Video
 ###### Assignment:
 * For Thursday: Go back + look at your initial self-portrait. Make a new one using HTML, (responsive) CSS + JavaScript. Post a link to it [here](https://github.com/rebleo/webDev2019/wiki/Week-12#interactive-self-portrait-ii).
 * Work on your [final project](https://github.com/rebleo/webDev2019/blob/master/week11/final.pdf).
