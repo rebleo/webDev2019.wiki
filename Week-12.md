@@ -14,4 +14,4 @@
 
 
 ###### Interactive Self Portrait II:
-* Rebecca
+* 
