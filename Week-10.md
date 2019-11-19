@@ -43,4 +43,4 @@ Using either JQuery or create a website. Read through the documentation and get 
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/week10_2/index.html)
 * [George](https://geosot99.github.io/11)
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week11/index.html)
-* [Nicole] (https://nicoleish.github.io/webdev2019/all_work/week10_thurs/index.html)
+* [Nicole](https://nicoleish.github.io/webdev2019/all_work/week10_thurs/index.html)
