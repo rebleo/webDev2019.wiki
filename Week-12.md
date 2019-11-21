@@ -7,7 +7,7 @@
 ###### Assignment:
 * For Thursday: Go back + look at your initial self-portrait. Make a new one using HTML, (responsive) CSS + JavaScript. Post a link to it [here](https://github.com/rebleo/webDev2019/wiki/Week-12#interactive-self-portrait-ii).
 * Work on your [final project](https://github.com/rebleo/webDev2019/blob/master/week11/final.pdf).
-* 3 slide 3 minute final project proposal presentations are Tuesday the 26th. Make sure your slides are hosted on your server. 
+* 3 slide 3 minute final project proposal presentations are Tuesday the 26th. Make sure your slides are hosted on your server + post a link to them [here](https://github.com/rebleo/webDev2019/wiki/Week-13#final-project-proposals) in advance of class on Tuesday.
 ##### Class 23 - Thursday November 21
 * Look at Selfie Sites
 * Review
