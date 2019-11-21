@@ -16,4 +16,4 @@
 
 
 ###### Interactive Self Portrait II:
-* 
+* [George](https://geosot99.github.io/12/)
