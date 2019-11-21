@@ -4,7 +4,7 @@
 * User Testing + Final Project Studio
 
 ***
-##### Final Project Sites to be Uploaded + posted to the wikie [here] by 11:59 pm on Thursday December 19. 
+##### Final Project Sites to be Uploaded + posted to the wiki [here] by 11:59 pm on Thursday December 19. 
 ***
 
 ##### Class 27 - Tuesday December 10
