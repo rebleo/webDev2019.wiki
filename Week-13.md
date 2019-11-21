@@ -6,3 +6,4 @@
 ##### Thursday November 28 - No Class Thxgiving
 ###### Final Project Proposals:
 
+* [George](https://geosot99.github.io/13/)
