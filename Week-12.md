@@ -10,7 +10,7 @@
 * 3 slide 3 minute final project proposal presentations are Tuesday the 26th. Make sure your slides are hosted on your server. 
 ##### Class 23 - Thursday November 21
 * Look at Selfie Sites
-* Intro to Node + Web Apps
+* Review
 
 
 
