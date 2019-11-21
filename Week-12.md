@@ -20,4 +20,4 @@
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week12selfPortrait/)
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/week12/)
 * [Daniel](https://ninjadan56.github.io/week12/)
-* [Nicolai](https://ncardinale.github.io/WebDev2019/Self_Portrait_Java/)
+* [Nicolai](https://ncardinale.github.io/WebDev2019/SelfPortraitJava/)
