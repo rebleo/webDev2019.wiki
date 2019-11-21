@@ -21,3 +21,4 @@
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/week12/)
 * [Daniel](https://ninjadan56.github.io/week12/)
 * [Nicolai](https://ncardinale.github.io/WebDev2019/Self_Portrait_Java/)
+* [gina](https://gtl245.github.io/Week12/home.html) + [Final Proposal](https://gtl245.github.io/FinalProposal/index.html)
