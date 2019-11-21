@@ -20,7 +20,7 @@
 * [Jessy](https://jessywwang.github.io/myWebsite/HW/week12selfPortrait/)
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/week12/)
 * [Daniel](https://ninjadan56.github.io/week12/)
-* [gina](https://gtl245.github.io/Week12/home.html) + [Final Proposal](https://gtl245.github.io/FinalProposal/index.html)
 * [Nicolai](https://ncardinale.github.io/WebDev2019/SelfPortraitJava/)
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week12/index.html)
 * [Peiyan](https://981015lpy.github.io/week12.html)
+* [gina](https://gtl245.github.io/Week12/home.html) + [Final Proposal](https://gtl245.github.io/FinalProposal/index.html)
