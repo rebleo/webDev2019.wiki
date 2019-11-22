@@ -26,4 +26,5 @@
 * [Peiyan](https://981015lpy.github.io/week12.html)
 * [gina](https://gtl245.github.io/Week12/home.html) + [Final Proposal](https://gtl245.github.io/FinalProposal/index.html)
 * [Raeva](https://raevas.github.io/Week13_Site/)
+* [Gloria](https://gloriakim1.github.io/self_portrait2/index.html)
 * [Nandita](https://nandita118.github.io/nandita118.github.io/week_12_self_portrait2/index.html)
