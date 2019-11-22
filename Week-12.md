@@ -4,6 +4,7 @@
 * Getting User Data
   * Geolocation
   * Video
+###### [Resources](https://github.com/rebleo/webDev2019/blob/master/week12/week12.md)
 ###### Assignment:
 * For Thursday: Go back + look at your initial self-portrait. Make a new one using HTML, (responsive) CSS + JavaScript. Post a link to it [here](https://github.com/rebleo/webDev2019/wiki/Week-12#interactive-self-portrait-ii).
 * Work on your [final project](https://github.com/rebleo/webDev2019/blob/master/week11/final.pdf).
