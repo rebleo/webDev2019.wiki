@@ -1,6 +1,7 @@
-##### Class 24 - Tuesday November 26
-3 Slide - 3 Minute Final Project Proposal Presentations 
-(+ pizza party)
+##### Class 24 - Tuesday November 26 - Pizza Presentation Party
+* Automate User Testing Schedule
+* 3 Minute Final Project Proposal Presentations 
+
 ###### Assignment:
 * Work on final your final project. Create a prototype. User testing is nxt week!
 ##### Thursday November 28 - No Class Thxgiving
