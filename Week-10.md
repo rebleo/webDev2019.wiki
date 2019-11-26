@@ -19,6 +19,7 @@ p5.js pair programming cont'd - With your partner create a p5 script + getting i
 * [George](https://geosot99.github.io/10/) and Nicole
 * [Jack + Peiyan](https://jack-z0111.github.io/week10/)
 * [Gloria + Nandita](https://gloriakim1.github.io/week_10/index.html)
+* [Ashia](https://aw3313.github.io/week10/index.html)
 ***
 ##### Class 19 - Thursday November 7 
 * Discuss HW
@@ -44,4 +45,3 @@ Using either JQuery or create a website. Read through the documentation and get 
 * [George](https://geosot99.github.io/11)
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week11/index.html)
 * [Nicole](https://nicoleish.github.io/webdev2019/all_work/week10_thurs/index.html)
-* [Ashia](https://aw3313.github.io/week10/index.html)
