@@ -18,3 +18,4 @@
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week13/index.html)
 * [Nicolai](https://ncardinale.github.io/WebDev2019/EscapeRoomPrez/)
 * [Daniel](https://ninjadan56.github.io/week13/)
+* [Kyra-Lee](https://docs.google.com/presentation/d/1dxi4MUqW-DG8kxvOCT8IOranUJnDzUB96MVzMP4XYo8/edit?usp=sharing)
