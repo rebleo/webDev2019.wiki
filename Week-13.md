@@ -17,3 +17,4 @@
 * [Ashia](https://aw3313.github.io/week12/index.html)
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week13/index.html)
 * [Nicolai](https://ncardinale.github.io/WebDev2019/EscapeRoomPrez/)
+* [Daniel](https://ninjadan56.github.io/week13/)
