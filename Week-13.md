@@ -17,7 +17,7 @@
 * [Jack](https://jack-z0111.github.io/Webdev_final/)
 * [Ashia](https://aw3313.github.io/week12/index.html)
 * [Ashley](https://ashleydeo.github.io/Classes/WebDev/Week13/index.html)
-* [Nicolai](https://ncardinale.github.io/WebDev2019/EscapeRoomPrez2/)
+* [Nicolai](https://ncardinale.github.io/WebDev2019/EscapeRoomPrez2/index.html)
 * [Daniel](https://ninjadan56.github.io/week13/)
 * [Kyra-Lee](https://docs.google.com/presentation/d/1dxi4MUqW-DG8kxvOCT8IOranUJnDzUB96MVzMP4XYo8/edit?usp=sharing)
 * [Gabriel](https://drive.google.com/file/d/1yF8LHPeOELSN2c-ri2eVYbNRkO4qhEat/view?usp=sharing)
