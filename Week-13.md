@@ -13,3 +13,4 @@
 * [Jessy](https://drive.google.com/file/d/1-vPKu-vODVotf9sHfLHF0cS8HSrLmK0l/view?usp=sharing)
 * [Nicole](https://nicoleish.github.io/webdev2019/all_work/final_project/index.html)
 * [Peiyan](https://981015lpy.github.io/finalslide.html)
+* [Jack](https://jack-z0111.github.io/Webdev_final/)
