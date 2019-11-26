@@ -11,3 +11,4 @@
 * [Gloria](https://gloriakim1.github.io/week_13)
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/finalProposal/assets/player/KeynoteDHTMLPlayer.html#0)
 * [Jessy](https://drive.google.com/file/d/1-vPKu-vODVotf9sHfLHF0cS8HSrLmK0l/view?usp=sharing)
+* [Nicole](https://nicoleish.github.io/webdev2019/all_work/final_project/index.html)
