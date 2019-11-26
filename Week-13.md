@@ -12,3 +12,4 @@
 * [Lily](https://lilyuuu.github.io/fall2019/WebDev/finalProposal/assets/player/KeynoteDHTMLPlayer.html#0)
 * [Jessy](https://drive.google.com/file/d/1-vPKu-vODVotf9sHfLHF0cS8HSrLmK0l/view?usp=sharing)
 * [Nicole](https://nicoleish.github.io/webdev2019/all_work/final_project/index.html)
+* [Peiyan](https://981015lpy.github.io/finalslide.html)
