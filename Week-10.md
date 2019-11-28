@@ -20,7 +20,7 @@ p5.js pair programming cont'd - With your partner create a p5 script + getting i
 * [Jack + Peiyan](https://jack-z0111.github.io/week10/)
 * [Gloria + Nandita](https://gloriakim1.github.io/week_10/index.html)
 * [Ashia](https://aw3313.github.io/week10/index.html)
-* [Brian](https://editor.p5js.org/briankangmh/present/pIzJW1nQ4)
+* [Brian](https://editor.p5js.org/briankangmh/present/pIzJW1nQ4) !Epilepsy Warning!
 ***
 ##### Class 19 - Thursday November 7 
 * Discuss HW
