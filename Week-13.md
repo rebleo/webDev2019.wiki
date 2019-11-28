@@ -21,3 +21,4 @@
 * [Daniel](https://ninjadan56.github.io/week13/)
 * [Kyra-Lee](https://docs.google.com/presentation/d/1dxi4MUqW-DG8kxvOCT8IOranUJnDzUB96MVzMP4XYo8/edit?usp=sharing)
 * [Gabriel](https://drive.google.com/file/d/1yF8LHPeOELSN2c-ri2eVYbNRkO4qhEat/view?usp=sharing)
+* [Brian](https://pasteapp.com/p/xtaoD6zYmsd?view=8XAmUaLYbvK)
