@@ -23,6 +23,7 @@ User Testing + Final Project Studio
 * Lily
 
 ***
+##### Final Project Presentations Sites to be Uploaded in Advance of your Presentation Day + posted to the wiki [here](https://github.com/rebleo/webDev2019/wiki/**-Final-Projects)
 ##### Final Project Sites to be Uploaded + posted to the wiki [here](https://github.com/rebleo/webDev2019/wiki/**-Final-Projects) by 11:59 pm on Thursday December 19. 
 ***
 
