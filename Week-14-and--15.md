@@ -5,7 +5,7 @@ Kyra-Lee, Nicole, George, Brian, Gloria, Alex, Jack, Raeva, Nandita, Jessy, Lily
 
 ***
 ##### Final Project 
-* You will have about 13 minutes for your presentations. You will have 7 minutes to talk + 5 minutes of feedback. Your slide deck should be hosted in a directory with its own URL. Presentations Sites shouldo be uploaded in advance of your presentation Day + posted to the wiki [here](https://github.com/rebleo/webDev2019/wiki/**-Final-Projects)
+* You will have about 13 minutes for your presentations. You will have 7 minutes to talk + 5 minutes of feedback. Your slide deck should be hosted in a directory with its own URL. Presentations Sites should be uploaded in advance of your presentation Day + posted to the wiki [here](https://github.com/rebleo/webDev2019/wiki/**-Final-Projects)
 * To turn in Final Projects. Site uploaded to your pages with its own URL + posted to the wiki [here](https://github.com/rebleo/webDev2019/wiki/**-Final-Projects) by 11:59 pm on Thursday December 19. 
 ***
 
