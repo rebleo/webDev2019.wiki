@@ -1,6 +1,5 @@
-##### Class 25 - Tuesday December 3
-User Testing + Final Project Studio 
-* Ashia, Gina, Gabe, Daniel: [user-testing](https://ninjadan56.github.io/week14/), Zainab, Ashley, Peiyan, Nicolai
+##### Class 25 - Tuesday December 3 - User Testing + Final Project Studio 
+Ashia, Gina, Gabe, Daniel: [user-testing](https://ninjadan56.github.io/week14/), Zainab, Ashley, Peiyan, Nicolai
 ##### Class 26 - Thursday December 5
 User Testing + Final Project Studio
 * Kyra-Lee, Nicole, George, Brian, Gloria, Alex, Jack, Raeva, Nandita, Jessy, Lily
