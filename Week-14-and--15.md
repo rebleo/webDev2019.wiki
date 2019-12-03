@@ -12,24 +12,8 @@ User Testing + Final Project Studio
 
 ##### Class 27 - Tuesday December 10
 Final Project Presentations
-  * Ashia
-  * Gina
-  * Gabe
-  * Daniel
-  * Zainab
-  * Ashley
-  * Peiyan
-  * Nicolai
-  * Lily
+* Ashia, Gina, Gabe, Daniel, Zainab, Ashley, Peiyan, Nicolai,  Lily
+
 ##### Class 28 - Thursday December 12
 Final Project Presentations
-* Kyra-Lee
-* Nicole
-* George
-* Brian
-* Gloria
-* Alex
-* Jack
-* Raeva
-* Nandita
-* Jessy
+* Kyra-Lee, Nicole, George, Brian, Gloria, Alex, Jack, Raeva, Nandita, Jessy
