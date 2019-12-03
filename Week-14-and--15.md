@@ -1,23 +1,9 @@
 ##### Class 25 - Tuesday December 3
 User Testing + Final Project Studio 
-* Ashia, Gina, Gabe, Daniel: [user-testing](https://ninjadan56.github.io/week14/)
-* Zainab
-* Ashley
-* Peiyan
-* Nicolai
+* Ashia, Gina, Gabe, Daniel: [user-testing](https://ninjadan56.github.io/week14/), Zainab, Ashley, Peiyan, Nicolai
 ##### Class 26 - Thursday December 5
 User Testing + Final Project Studio
-* Kyra-Lee
-* Nicole
-* George
-* Brian
-* Gloria
-* Alex
-* Jack
-* Raeva
-* Nandita
-* Jessy
-* Lily
+* Kyra-Lee, Nicole, George, Brian, Gloria, Alex, Jack, Raeva, Nandita, Jessy, Lily
 
 ***
 ##### Final Project Presentations Sites to be Uploaded in Advance of your Presentation Day + posted to the wiki [here](https://github.com/rebleo/webDev2019/wiki/**-Final-Projects)
