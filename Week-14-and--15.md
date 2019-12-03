@@ -3,7 +3,7 @@ User Testing + Final Project Studio
 * Ashia
 * Gina
 * Gabe
-* Daniel [user-testing](https://ninjadan56.github.io/week14/)
+* Daniel: [user-testing](https://ninjadan56.github.io/week14/)
 * Zainab
 * Ashley
 * Peiyan
