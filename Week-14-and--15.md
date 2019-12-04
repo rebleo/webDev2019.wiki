@@ -2,6 +2,7 @@
 Ashia, Gina, Gabe, Daniel: [user-testing](https://ninjadan56.github.io/week14/), Zainab, Ashley, Peiyan, Nicolai
 ##### Class 26 - Thursday December 5 - User Testing + Final Project Studio
 Kyra-Lee, Nicole, George, Brian, Gloria, Alex, Jack, Raeva, Nandita, Jessy, Lily
+***
 ##### Course Evaluations
 Here is [the link](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1198/20417/Y_LEC/10) to course evaluations. You have until Dec. 15 to fill it out. I'll give you some time in class on Thursday to do so. 
 
