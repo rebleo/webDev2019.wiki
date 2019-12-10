@@ -11,7 +11,7 @@
 * Daniel
 * gina 
 * Peiyan
-* Gabriel
+* Gabriel - [A very ok presentation](https://gabrielhub.github.io/puzzlebox/documents/) + [AgnesWantsToDie](https://gabrielhub.github.io/puzzlebox/)
 * Raeva
 * George
 * ixin(Jessy)
