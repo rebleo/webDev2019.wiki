@@ -15,6 +15,6 @@
 * Raeva
 * George
 * ixin(Jessy)
-* Ashia
+* Ashia(https://aw3313.github.io/final_web_S.E.X/index.html)
 * Lily (Peixuan) 
 * Jack
