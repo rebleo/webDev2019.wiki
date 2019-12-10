@@ -8,7 +8,7 @@
 * Brian
 * Gloria
 * Nandita 
-* Daniel
+* Daniel -[presentation](https://ninjadan56.github.io/final%20presentation/) + [website](https://ninjadan56.github.io/week15/)
 * gina - [Presentation](https://gtl245.github.io/FinalPresentation/index.html)
 * Peiyan
 * Gabriel - [A very ok presentation](https://gabrielhub.github.io/puzzlebox/documents/) + [AgnesWantsToDie](https://gabrielhub.github.io/puzzlebox/)
