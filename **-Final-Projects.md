@@ -15,6 +15,6 @@
 * Raeva
 * George
 * ixin(Jessy)
-* Ashia[Website](https://aw3313.github.io/final_web_S.E.X/index.html)
+* Ashia [Presentation](https://aw3313.github.io/eden_presi/index.html)[Website](https://aw3313.github.io/final_web_S.E.X/index.html)
 * Lily (Peixuan) - [Presentation](https://lilyuuu.github.io/fall2019/WebDev/finalPresentation/assets/player/KeynoteDHTMLPlayer.html) + [Art Gallery](https://lilyuuu.github.io/fall2019/WebDev/final/index.html)
 * Jack
