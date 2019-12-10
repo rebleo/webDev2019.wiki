@@ -9,7 +9,7 @@
 * Gloria
 * Nandita 
 * Daniel
-* gina 
+* gina - [Presentation](https://gtl245.github.io/FinalPresentation/index.html)
 * Peiyan
 * Gabriel - [A very ok presentation](https://gabrielhub.github.io/puzzlebox/documents/) + [AgnesWantsToDie](https://gabrielhub.github.io/puzzlebox/)
 * Raeva
