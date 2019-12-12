@@ -4,7 +4,7 @@
 * Nicolai - [Presentation](https://docs.google.com/presentation/d/1WSP4xGOuwTM4f_GoKgdzgd246ISklM5xh0IlwAUT6go/edit?usp=sharing) + [website](https://github.com/ncardinale/WebDev2019/FinalV3/index.html)
 * Ashley - [Presentation](https://docs.google.com/presentation/d/1U0yocXw_DuzYAfZAvSL3RLe0zYFE70s941m3nJOUW6A/edit?usp=sharing) + [Website](https://ashleydeo.github.io/test.html)
 * Nicole - [Presentation](https://nicoleish.github.io/webdev2019/all_work/finalpres.html) + [Website](https://nicoleish.github.io/webdev2019/final/index.html)
-* Kyra-Lee
+* Kyra-Lee - [Presentation](https://docs.google.com/presentation/d/1TbxT2RtCR0-rimWPgaHCn4zAt2VFRKoAqjwfdrWt6xo/edit?usp=sharing)
 * Brian
 * Gloria
 * Nandita 
