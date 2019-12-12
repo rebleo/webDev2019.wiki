@@ -3,7 +3,7 @@
 * Alexander
 * Nicolai
 * Ashley - [Presentation](https://docs.google.com/presentation/d/1U0yocXw_DuzYAfZAvSL3RLe0zYFE70s941m3nJOUW6A/edit?usp=sharing) + [Website](https://ashleydeo.github.io/test.html)
-* Nicole
+* Nicole - [Presentation](https://nicoleish.github.io/webdev2019/all_work/finalpres.html) + [Website](https://nicoleish.github.io/webdev2019/final/index.html)
 * Kyra-Lee
 * Brian
 * Gloria
