@@ -12,7 +12,7 @@
 * gina - [Presentation](https://gtl245.github.io/FinalPresentation/index.html)
 * Peiyan
 * Gabriel - [A very ok presentation](https://gabrielhub.github.io/puzzlebox/documents/) + [AgnesWantsToDie](https://gabrielhub.github.io/puzzlebox/)
-* Raeva[Presentation](https://raevas.github.io/Final_Presentation/) + [Website](https://raevas.github.io/Final_Site/)
+* Raeva [Presentation](https://raevas.github.io/Final_Presentation/) + [Website](https://raevas.github.io/Final_Site/)
 * [George](https://geosot99.github.io/14/) _(presentation on About page)_
 * [Zixin(Jessy)](https://docs.google.com/presentation/d/1qjuUw35VURe-k6Nk6bNVqXp8Nyx9nMHwnSYUno_W9Dw/edit?usp=sharing) + website running on local server
 * Ashia [Presentation](https://aw3313.github.io/eden_presi/index.html) [Website](https://aw3313.github.io/final_web_S.E.X/index.html)
