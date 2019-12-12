@@ -14,7 +14,7 @@
 * Gabriel - [A very ok presentation](https://gabrielhub.github.io/puzzlebox/documents/) + [AgnesWantsToDie](https://gabrielhub.github.io/puzzlebox/)
 * Raeva
 * [George](https://geosot99.github.io/14/) _(presentation on About page)_
-* ixin(Jessy)
+* [Zixin(Jessy)](https://docs.google.com/presentation/d/1qjuUw35VURe-k6Nk6bNVqXp8Nyx9nMHwnSYUno_W9Dw/edit?usp=sharing) + website running on local server
 * Ashia [Presentation](https://aw3313.github.io/eden_presi/index.html) [Website](https://aw3313.github.io/final_web_S.E.X/index.html)
 * Lily (Peixuan) - [Presentation](https://lilyuuu.github.io/fall2019/WebDev/finalPresentation/assets/player/KeynoteDHTMLPlayer.html) + [Art Gallery](https://lilyuuu.github.io/fall2019/WebDev/final/index.html)
 * Jack
