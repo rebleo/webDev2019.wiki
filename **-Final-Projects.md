@@ -5,7 +5,7 @@
 * Ashley - [Presentation](https://docs.google.com/presentation/d/1U0yocXw_DuzYAfZAvSL3RLe0zYFE70s941m3nJOUW6A/edit?usp=sharing) + [Website](https://ashleydeo.github.io/test.html)
 * Nicole - [Presentation](https://nicoleish.github.io/webdev2019/all_work/finalpres.html) + [Website](https://nicoleish.github.io/webdev2019/final/index.html)
 * Kyra-Lee - [Presentation](https://docs.google.com/presentation/d/1TbxT2RtCR0-rimWPgaHCn4zAt2VFRKoAqjwfdrWt6xo/edit?usp=sharing) + [Website](https://kyra-lee8.github.io/Final/)
-* Brian
+* Brian [Presentation](https://pasteapp.com/p/oQ7lcptMYRS?view=862CwIVHwkb)
 * Gloria
 * Nandita 
 * Daniel -[presentation](https://ninjadan56.github.io/final%20presentation/) + [website](https://ninjadan56.github.io/week15/)
