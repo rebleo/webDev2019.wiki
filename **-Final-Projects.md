@@ -1,5 +1,4 @@
 #### Final Project sites are due Thursday December 19th at 11:59pm 
-* Rebecca - [Insert Great Presentation Title Here]() + [Insert Great WebSite Name Here]()
 * Alexander
 * Nicolai - [Presentation](https://docs.google.com/presentation/d/1WSP4xGOuwTM4f_GoKgdzgd246ISklM5xh0IlwAUT6go/edit?usp=sharing) + [website](https://ncardinale.github.io/WebDev2019/)
 * Ashley - [Presentation](https://docs.google.com/presentation/d/1U0yocXw_DuzYAfZAvSL3RLe0zYFE70s941m3nJOUW6A/edit?usp=sharing) + [Website](https://ashleydeo.github.io/test.html)
