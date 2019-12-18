@@ -9,7 +9,7 @@
 * Nandita 
 * Daniel -[presentation](https://ninjadan56.github.io/final%20presentation/) + [website](https://ninjadan56.github.io/week15/)
 * gina - [Presentation](https://gtl245.github.io/FinalPresentation/index.html)
-* Peiyan - [Presentation](https://981015lpy.github.io/finalpresentation.html) + [Website](https://drive.google.com/open?id=1UDImEYpEEMLWdLgibYiwfb5Jewj18Gip) + [Repository]
+* Peiyan - [Presentation](https://981015lpy.github.io/finalpresentation.html) + [Website](https://drive.google.com/open?id=1UDImEYpEEMLWdLgibYiwfb5Jewj18Gip) + [Repository](https://github.com/981015lpy/981015lpy.github.io/tree/master/HP_Final)
 * Gabriel - [A very ok presentation](https://gabrielhub.github.io/puzzlebox/documents/) + [AgnesWantsToDie](https://gabrielhub.github.io/puzzlebox/)
 * Raeva [Presentation](https://raevas.github.io/Final_Presentation/) + [Website](https://raevas.github.io/Final_Site/)
 * [George](https://geosot99.github.io/14/) _(presentation on About page)_
